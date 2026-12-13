@@ -3,6 +3,7 @@
 
   python3 tools/publish_youtube.py --check                    # token works? prints the channel name
   python3 tools/publish_youtube.py episodes/<id> VIDEO.mp4    # upload, set thumbnail, record in state/
+  python3 tools/publish_youtube.py --thumbnail episodes/<id> VIDEO_ID   # set the thumbnail again
 
 Secrets (GitHub > Settings > Secrets and variables > Actions):
   YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
@@ -150,7 +151,7 @@ def thumbnail(tok, ep, vid):
 def record(ep, vid):
     p = "state/posted.json"
     s = json.load(open(p)) if os.path.exists(p) else {}
-    s[os.path.basename(ep.rstrip("/"))] = {"video_id": vid, "posted_at": datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "via": "API"}
+    s[os.path.basename(ep.rstrip("/"))] = {"video_id": vid, "posted_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "via": "API"}
     json.dump(s, open(p, "w"), indent=1)
 
 
@@ -158,6 +159,8 @@ if __name__ == "__main__":
     tok = access_token()
     if sys.argv[1] == "--check":
         check(tok)
+    elif sys.argv[1] == "--thumbnail":            # retry a custom thumbnail: --thumbnail EPISODE_DIR VIDEO_ID
+        thumbnail(tok, sys.argv[2], sys.argv[3])
     else:
         ep, video = sys.argv[1], sys.argv[2]
         check(tok)

@@ -1,0 +1,33 @@
+name: Set a thumbnail
+# Sets an episode's custom thumbnail on a video that is already posted (for example after the
+# channel's phone verification). Run it from Actions, or push request/thumbnail.txt with one line:
+#   EPISODE_FOLDER VIDEO_ID      e.g.  episodes-long/lf01-albula k64ogET30AY
+on:
+  workflow_dispatch:
+    inputs:
+      episode: {description: "Episode folder, e.g. episodes-long/lf01-albula", required: true}
+      video_id: {description: "YouTube video ID", required: true}
+  push:
+    branches: [main]
+    paths: [request/thumbnail.txt]
+permissions:
+  contents: read
+jobs:
+  thumb:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      EP: ${{ inputs.episode }}
+      VID: ${{ inputs.video_id }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set the thumbnail
+        run: |
+          set -o pipefail
+          if [ -z "$EP" ]; then read -r EP VID < request/thumbnail.txt; fi
+          case "$EP" in episodes/*|episodes-long/*) ;; *) echo "bad episode folder"; exit 1;; esac
+          [[ "$VID" =~ ^[A-Za-z0-9_-]{11}$ ]] || { echo "bad video id"; exit 1; }
+          python3 tools/publish_youtube.py --thumbnail "$EP" "$VID" 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"

@@ -56,4 +56,5 @@ clarity pass and sharpening. Photos get the same treatment.
 ## Home page and privacy policy
 
 `site/` is a free static site (home, privacy policy, terms) for the Google sign-in's branding page.
-Upload the folder to Cloudflare Pages (Workers & Pages > Create > Pages > Upload assets).
+The Website workflow publishes it to GitHub Pages at https://eusnaur.github.io/world-on-rails/ once
+Settings > Pages > Source is set to GitHub Actions (free for public repositories).
