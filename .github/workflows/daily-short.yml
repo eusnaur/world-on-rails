@@ -79,6 +79,16 @@ jobs:
           f=$(ls episodes/${{ steps.pick.outputs.id }}/video*.mp4 | head -1)
           echo "VIDEO=$f" >> "$GITHUB_ENV"
           ffprobe -v error -show_entries stream=width,height,codec_name -show_entries format=duration,size -of compact "$f"
+      - name: Frame sheet for review (dry runs only, saved on the research branch)
+        if: steps.pick.outputs.id != '' && env.PUBLISH != 'true'
+        run: |
+          id=${{ steps.pick.outputs.id }}
+          ffmpeg -v error -y -i "$VIDEO" -vf "fps=1/3,scale=360:-2,tile=6x2" -frames:v 1 -q:v 3 "/tmp/$id.jpg"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch -q origin research && git worktree add -q /tmp/rv origin/research
+          cd /tmp/rv && mkdir -p review && cp "/tmp/$id.jpg" review/ && git add review
+          git commit -q -m "Review sheet $id [skip ci]" && git push -q origin HEAD:research || echo "no review sheet saved"
       - name: Keep the video for 7 days (Actions > this run > Artifacts)
         if: steps.pick.outputs.id != ''
         uses: actions/upload-artifact@v4
