@@ -101,8 +101,8 @@ jobs:
           git fetch -q origin research && git worktree add -q /tmp/rv origin/research
           cd /tmp/rv && mkdir -p review && cp "/tmp/$id.jpg" review/ && git add review
           git commit -q -m "Review sheet $id [skip ci]" && git push -q origin HEAD:research || echo "no review sheet saved"
-      - name: Keep the video for 7 days (Actions > this run > Artifacts)
-        if: steps.pick.outputs.id != ''
+      - name: Keep the video for 1 day on test runs (Actions > this run > Artifacts)
+        if: steps.pick.outputs.id != '' && env.PUBLISH != 'true'
         uses: actions/upload-artifact@v4
         with:
           name: ${{ steps.pick.outputs.id }}
@@ -110,7 +110,7 @@ jobs:
             ${{ env.VIDEO }}
             episodes/${{ steps.pick.outputs.id }}/thumbnail.png
             episodes/${{ steps.pick.outputs.id }}/thumbnail.jpg
-          retention-days: 7
+          retention-days: 1
       - name: Post to YouTube
         if: steps.pick.outputs.id != '' && env.PUBLISH == 'true'
         run: python3 tools/publish_youtube.py "episodes/${{ steps.pick.outputs.id }}" "$VIDEO"

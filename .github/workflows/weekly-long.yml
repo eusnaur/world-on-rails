@@ -68,7 +68,7 @@ jobs:
         run: PLAN_ONLY=1 python3 longform/render_long.py ep
       - uses: actions/upload-artifact@v4
         if: steps.pick.outputs.id != ''
-        with: { name: ep, path: ep, retention-days: 3, compression-level: 0 }
+        with: { name: ep, path: ep, retention-days: 1, compression-level: 0 }
   shots:
     needs: plan
     if: needs.plan.outputs.id != ''
@@ -85,7 +85,7 @@ jobs:
       - name: Render my share of the shots
         run: PART=${{ matrix.part }}/6 SEGDIR=segs python3 longform/render_long.py ep
       - uses: actions/upload-artifact@v4
-        with: { name: 'segs-${{ matrix.part }}', path: segs, retention-days: 3, compression-level: 0 }
+        with: { name: 'segs-${{ matrix.part }}', path: segs, retention-days: 1, compression-level: 0 }
   publish:
     needs: [plan, shots]
     runs-on: ubuntu-latest
@@ -112,9 +112,10 @@ jobs:
           echo "VIDEO=$f" >> "$GITHUB_ENV"
           ffprobe -v error -show_entries stream=width,height,codec_name -show_entries format=duration,size -of compact "$f"
           cat ep/chapters.txt 2>/dev/null | tee -a "$GITHUB_STEP_SUMMARY" || true
-      - name: Keep the 4K video for 7 days (Actions > this run > Artifacts)
+      - name: Keep the 4K video for 1 day on test runs (Actions > this run > Artifacts)
+        if: env.PUBLISH != 'true'
         uses: actions/upload-artifact@v4
-        with: { name: '${{ needs.plan.outputs.id }}-4k', path: '${{ env.VIDEO }}', retention-days: 7, compression-level: 0 }
+        with: { name: '${{ needs.plan.outputs.id }}-4k', path: '${{ env.VIDEO }}', retention-days: 1, compression-level: 0 }
       - name: Post to YouTube
         if: env.PUBLISH == 'true'
         env: {CHAPTERS_FILE: ep/chapters.txt}
