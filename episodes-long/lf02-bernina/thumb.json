@@ -1,0 +1,8 @@
+{"style": "poster",
+ "source": {"photo": "RhB ABe 8-12 with Bernina Express at Lago Bianco.jpg"}, "crop": [0.52, 0.48, 1.2],
+ "inset_source": {"photo": "RhB ABe 4-4 III Kreisviadukt Brusio.jpg"}, "inset_crop": [0.45, 0.6, 1.5],
+ "inset": [0.8, 0.36, 0.25], "arrow_from": [0.47, 0.17],
+ "title": ["The", "BERNINA LINE"],
+ "hook": [["The Train That", "white"], ["LOOPS UNDER", "yellow"], ["Itself!", "white"]],
+ "question": "How Does a Train Drop {1,800 m} With No Cog Wheel?",
+ "cta": ["Watch to the End", "to See the Spiral!"]}

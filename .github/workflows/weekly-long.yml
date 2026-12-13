@@ -111,11 +111,13 @@ jobs:
           f=ep/$(python3 -c "import json;print(json.load(open('ep/long.json')).get('out','long_4k.mp4'))")
           echo "VIDEO=$f" >> "$GITHUB_ENV"
           ffprobe -v error -show_entries stream=width,height,codec_name -show_entries format=duration,size -of compact "$f"
+          cat ep/chapters.txt 2>/dev/null | tee -a "$GITHUB_STEP_SUMMARY" || true
       - name: Keep the 4K video for 7 days (Actions > this run > Artifacts)
         uses: actions/upload-artifact@v4
         with: { name: '${{ needs.plan.outputs.id }}-4k', path: '${{ env.VIDEO }}', retention-days: 7, compression-level: 0 }
       - name: Post to YouTube
         if: env.PUBLISH == 'true'
+        env: {CHAPTERS_FILE: ep/chapters.txt}
         run: python3 tools/publish_youtube.py "episodes-long/${{ needs.plan.outputs.id }}" "$VIDEO"
       - name: Save what was posted
         if: env.PUBLISH == 'true'

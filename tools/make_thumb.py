@@ -12,6 +12,7 @@ thumb.json:
 Usage: python3 tools/make_thumb.py EPISODE_DIR [--raw]   (writes EP/thumbnail.jpg, and EP/thumb_raw.jpg with --raw)
 """
 import json, math, os, subprocess, sys, urllib.parse
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "pipeline"))
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "longform"))
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -39,7 +40,7 @@ def get_source(src):
         raise RuntimeError("failed " + url)
     ii = get(API + urllib.parse.urlencode(q))["query"]["pages"][0]["imageinfo"][0]
     url = ii.get("thumburl") if "photo" in src and (ii.get("width") or 0) > 3840 else ii["url"]
-    raw = "/tmp/thumb_src" + os.path.splitext(name)[1].lower()
+    raw = "/tmp/thumb_src_" + str(abs(hash(name))) + os.path.splitext(name)[1].lower()
     open(raw, "wb").write(get(url, binary=True))
     if "clip" in src:
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(src.get("t", 0)), "-i", raw, "-frames:v", "1", "-q:v", "1", "/tmp/thumb_frame.png"], check=True)
@@ -71,6 +72,13 @@ def fit_lines(lines, box):
 def main():
     ep = sys.argv[1]; spec = json.load(open(os.path.join(ep, "thumb.json"), encoding="utf-8"))
     im = get_source(spec["source"])
+    if spec.get("style") == "poster":
+        import thumb_poster
+        if "--raw" in sys.argv: cover(im, *spec.get("crop", [0.5, 0.5, 1.0])).save(os.path.join(ep, "thumb_raw.jpg"), quality=92)
+        ins = get_source(spec["inset_source"]) if spec.get("inset_source") else im
+        if "--raw" in sys.argv and spec.get("inset_source"): ins.save(os.path.join(ep, "thumb_raw_inset.jpg"), quality=92)
+        thumb_poster.make(spec, im, ins, cover).save(os.path.join(ep, "thumbnail.jpg"), quality=93)
+        print("thumbnail written", os.path.join(ep, "thumbnail.jpg")); return
     if "--raw" in sys.argv: cover(im, *spec.get("crop", [0.5, 0.5, 1.0])).save(os.path.join(ep, "thumb_raw.jpg"), quality=92)
     im = look.photo(cover(im, *spec.get("crop", [0.5, 0.5, 1.0])))
     # darken behind the text so it reads on a phone

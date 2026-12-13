@@ -1,0 +1,802 @@
+{
+ "title": "The Bernina line: over the top of the Alps without a cog",
+ "out": "bernina_4k.mp4",
+ "speed": 0.9,
+ "gap": 1.2,
+ "lead": 0.0,
+ "music_seed": 41,
+ "beats": [
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Brusio_spiral_viaduct__2021_02_28_.webm",
+     "start": 62,
+     "credit": "Shesmax, CC BY-SA 4.0",
+     "w": 1,
+     "title": "THE BERNINA LINE",
+     "sub": "Over the top of the Alps, without a cog"
+    }
+   ]
+  },
+  {
+   "say": "A red train is running in a circle. Not around a station, not around a yard, but around itself, on a curved stone viaduct, in a valley near the Italian border. It passes under its own track, comes back round, and carries on downhill as if nothing strange has happened.",
+   "shots": [
+    {
+     "clip": "Brusio_spiral_viaduct__2021_02_28_.webm",
+     "start": 95,
+     "credit": "Shesmax, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Brusio_spiral_viaduct__2021_02_28_.webm",
+     "start": 108,
+     "credit": "Shesmax, CC BY-SA 4.0",
+     "w": 1.2
+    }
+   ]
+  },
+  {
+   "say": "This is the Brusio spiral, one small piece of the Bernina line. It is the highest railway across the Alps, and one of the steepest railways in the world that runs without a single cog. In about sixty kilometres it climbs from the Engadine over the Bernina Pass, and then drops all the way to Italy. This is its story.",
+   "shots": [
+    {
+     "photo": "RhB_ABe_8_12_with_Bernina_Express_at_Lago_Bianco.jpg",
+     "zoom": "in",
+     "credit": "Kabelleger / David Gubler, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "Alp_Gr_m_railway_station_2022_09_27_08.jpg",
+     "zoom": "out",
+     "credit": "Leonhard Lenz, CC0",
+     "w": 1
+    },
+    {
+     "photo": "Pal__Glacier_from_Alp_Gr_m_Station_2015.jpg",
+     "zoom": "pan",
+     "credit": "Cayambe, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Brusio_spiral_viaduct__2021_02_28_.webm",
+     "start": 145,
+     "credit": "Shesmax, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.85
+    }
+   ]
+  },
+  {
+   "chapter": "Power and tourists",
+   "say": "When the Albula line reached St. Moritz in nineteen oh four, the Engadine finally had a railway. But south of St. Moritz rose the Bernina Pass, and on the far side lay the Valposchiavo and Italy. A year later, a new company was founded to cross it.",
+   "shots": [
+    {
+     "photo": "SBB_Historic___P_B08_0011fr___Bernina_Bahn___Engadin_Suisse.jpg",
+     "zoom": "pan",
+     "credit": "Anton Reckziegel, CC0",
+     "w": 1
+    },
+    {
+     "photo": "Bahnhof_Pontresina_1908_CH_NB_Photoglob_Wehrli_EAD_WEHR_15237_B.jpg",
+     "zoom": "in",
+     "credit": "Jean Gaberell, public domain",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Its backers were not a canton or a state. They were the investors behind a hydro electric scheme near Brusio, who wanted a railway to reach their power plants and to bring tourists up to the glaciers. They won their concession in nineteen oh six, and the line was electric from the very first day.",
+   "shots": [
+    {
+     "photo": "Berninabahn_500_sFr_1913.jpg",
+     "zoom": "in",
+     "credit": "Berninabahn company, scan by EDHAC, public domain",
+     "w": 1
+    },
+    {
+     "photo": "CH_NB_Photoglob_Wehrli_EAD_WEHR_17724_B.jpg",
+     "zoom": "pan",
+     "credit": "Arthur Wehrli, public domain",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "Seven percent",
+   "say": "The engineers made one decision that shaped everything. The trains would climb by adhesion alone, steel wheels on steel rails, with no rack and no cog. On a normal main line, a gradient of two percent is steep. On the Bernina, the limit was set at seven percent.",
+   "shots": [
+    {
+     "photo": "Bernina_ABe_4_4_III_54_Bernina_Bernina_Suot.jpg",
+     "zoom": "in",
+     "credit": "SchmalspurDVZO, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "2011_08_02_13_05_12_Switzerland_Alp_Gr_m.jpg",
+     "zoom": "out",
+     "credit": "Hansueli Krapf, CC BY-SA 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "That means rising seven metres for every hundred metres of track, up and down a pass more than two thousand two hundred metres high. Between the summit and Tirano, the line drops one thousand eight hundred and twenty four metres. Few railways anywhere in the world without a cog are this steep.",
+   "shots": [
+    {
+     "photo": "Alp_Gr_m_railway_station_2022_09_27_04.jpg",
+     "zoom": "pan",
+     "credit": "Leonhard Lenz, CC0",
+     "w": 1
+    },
+    {
+     "photo": "Alp_Gr_m_railway_station_turn_in_snow.jpg",
+     "zoom": "in",
+     "credit": "Paradise Chronicle, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "Opening",
+   "say": "The railway opened in pieces. In July nineteen oh eight, the first trains ran from Pontresina to Morteratsch, and at the southern end from Tirano to Poschiavo. More sections followed in nineteen oh eight and nineteen oh nine.",
+   "shots": [
+    {
+     "photo": "CH_NB_Photoglob_Wehrli_EAD_WEHR_17436_B.jpg",
+     "zoom": "in",
+     "credit": "Jean Gaberell, public domain",
+     "w": 1
+    },
+    {
+     "photo": "CH_NB_Photoglob_Wehrli_EAD_WEHR_15493_B.jpg",
+     "zoom": "pan",
+     "credit": "Jean Gaberell, public domain",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "The hardest section, over the top of the pass and down the other side, was finished on the fifth of July, nineteen ten. For the first time, you could travel by train from the Engadine to Italy, straight over the Alps.",
+   "shots": [
+    {
+     "photo": "CH_NB_Photoglob_Wehrli_EAD_WEHR_17727_B.jpg",
+     "zoom": "in",
+     "credit": "Arthur Wehrli, public domain",
+     "w": 1
+    },
+    {
+     "photo": "CH_NB_Photoglob_Wehrli_EAD_WEHR_17437_B.jpg",
+     "zoom": "out",
+     "credit": "Jean Gaberell, public domain",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "photo": "RhB_ABe_8_12_Punt_Muragl___Pontresina.jpg",
+     "zoom": "pan",
+     "credit": "Kabelleger, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "Morteratsch",
+   "say": "From St. Moritz the line crosses the Inn and runs up the valley to Pontresina, where two different electric systems meet on the same tracks. Then the scenery changes. Near Morteratsch station, a glacier comes down towards the line.",
+   "shots": [
+    {
+     "photo": "RhB_ABe_8_12_Punt_Muragl___Pontresina.jpg",
+     "zoom": "in",
+     "credit": "Kabelleger, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "Bernina_railway_20130628_153612.jpg",
+     "zoom": "pan",
+     "credit": "Ka23 13, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "The Bernina line was built with its own power system, a direct current supply that was later raised to one thousand volts. The rest of the Rhaetian Railway runs on alternating current at eleven thousand volts. For decades that meant separate trains for each, and even today the newest trains carry the equipment to run on both.",
+   "shots": [
+    {
+     "photo": "CH_NB_Photoglob_Wehrli_EAD_WEHR_17436_B.jpg",
+     "zoom": "pan",
+     "credit": "Jean Gaberell, public domain",
+     "w": 1
+    },
+    {
+     "photo": "RhB_ABe_8_12_Allegra_between_Lagalb_and_Ospizio_Bernina.jpg",
+     "zoom": "in",
+     "credit": "Kabelleger / David Gubler, CC BY-SA 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Just beyond it is the Montebello curve, where trains swing round a wide bend with the Bernina massif and its ice behind them. It is one of the most photographed places on any Swiss railway.",
+   "shots": [
+    {
+     "photo": "Morteratsch_Berninabahn_Montebello_curve_03.jpg",
+     "zoom": "pan",
+     "credit": "Asurnipal, CC BY-SA 4.0",
+     "w": 1.3
+    }
+   ]
+  },
+  {
+   "say": "The glacier itself has been shrinking for more than a century. Along the footpath from the station, signs mark where its ice reached in years gone by, and the walk to today's edge of the glacier is a long one.",
+   "shots": [
+    {
+     "photo": "CH_NB_Photoglob_Wehrli_EAD_WEHR_17724_B.jpg",
+     "zoom": "in",
+     "credit": "Arthur Wehrli, public domain",
+     "w": 1
+    },
+    {
+     "photo": "Bernina_railway_20130628_153612.jpg",
+     "zoom": "out",
+     "credit": "Ka23 13, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "Lago Bianco",
+   "say": "The climb from Pontresina is relentless. The trains lean into curve after curve, and the motors work hard the whole way, because on a seven percent gradient there is no rest. Below the summit, the track runs close beside the road over the pass, and for a while cars and trains climb side by side.",
+   "shots": [
+    {
+     "photo": "Bernina_ABe_4_4_III_54_Bernina_Bernina_Suot.jpg",
+     "zoom": "pan",
+     "credit": "SchmalspurDVZO, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "ABe_8_12__Allegra__3511_der_RhB_erreicht_Bernina_Lagalb__2026_.jpg",
+     "zoom": "in",
+     "credit": "JoachimKohler-HB, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Above the tree line the valley opens out into rock and water. The track runs along the shore of Lago Bianco, the white lake, its water clouded pale by glacial silt.",
+   "shots": [
+    {
+     "photo": "RhB_ABe_4_4_III_mit_Bernina_Express_am_Lago_Bianco.jpg",
+     "zoom": "pan",
+     "credit": "Kabelleger / David Gubler, CC BY-SA 3.0",
+     "w": 1
+    },
+    {
+     "photo": "Bernina___lago_Bianco_15.jpg",
+     "zoom": "in",
+     "credit": "Alain Rouiller, CC BY-SA 2.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Lago Bianco is not only scenery. It is dammed at both ends, and its water feeds the power stations far below in the valley, the same hydro power that brought the railway here in the first place.",
+   "shots": [
+    {
+     "photo": "Bernina___lago_Bianco_15.jpg",
+     "zoom": "pan",
+     "credit": "Alain Rouiller, CC BY-SA 2.0",
+     "w": 1
+    },
+    {
+     "photo": "RhB_ABe_4_4_III_Am_See_Br_cke.jpg",
+     "zoom": "in",
+     "credit": "Kabelleger / David Gubler, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "And the lake sits right on a watershed. Rain that falls on one side flows to the Inn and the Danube, and on to the Black Sea. Rain on the other side runs to the Po and the Adriatic.",
+   "shots": [
+    {
+     "photo": "Lago_Bianco_and_Lago_Nero_on_Bernina_Pass.jpg",
+     "zoom": "in",
+     "credit": "Patryk Hejduk, CC BY-SA 4.0",
+     "w": 1.3
+    }
+   ]
+  },
+  {
+   "say": "And here is the summit, Ospizio Bernina, two thousand two hundred and fifty three metres above the sea. It is the highest point of any railway that crosses the Alps.",
+   "shots": [
+    {
+     "photo": "Ospizio_Bernina_railway_station_2022_09_27_13.jpg",
+     "zoom": "out",
+     "credit": "Leonhard Lenz, CC0",
+     "w": 1
+    },
+    {
+     "photo": "RhB_ABe_4_4_III_56_and_51_Lago_Bianco.jpg",
+     "zoom": "pan",
+     "credit": "Kabelleger / David Gubler, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 12,
+   "gap": 0.0,
+   "shots": [
+    {
+     "photo": "RhB_ABe_8_12_with_Bernina_Express_at_Lago_Bianco.jpg",
+     "zoom": "pan",
+     "credit": "Kabelleger / David Gubler, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "RhB_ABe_4_4_III_mit_Bernina_Express_am_Lago_Bianco.jpg",
+     "zoom": "in",
+     "credit": "Kabelleger / David Gubler, CC BY-SA 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "Winter",
+   "say": "At first, the line was meant for summer only. Winter service began a few years after opening, and winter has fought the railway ever since. Snow up here can bury the track, and avalanches sweep down the slopes.",
+   "shots": [
+    {
+     "photo": "Berninabahn_zwischen_Lagalb_und_Ospizio_Bernina_im_Winter.jpg",
+     "zoom": "in",
+     "credit": "Kabelleger / David Gubler, public domain",
+     "w": 1
+    },
+    {
+     "photo": "CH_NB_Photoglob_Wehrli_EAD_WEHR_11372_B.jpg",
+     "zoom": "in",
+     "credit": "Arthur Wehrli, public domain",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "So the line runs through stone galleries and short tunnels, like the Arlas gallery near the summit. Over the years, stretches that lay in the path of avalanches were moved to safer ground. Late in the winter, when the danger is highest, explosives are used to bring the snow down safely before it can come down on its own.",
+   "shots": [
+    {
+     "photo": "Bernina_valley_Berninabahn_Arlas_Galerie_Berninahighway_01.jpg",
+     "zoom": "pan",
+     "credit": "Asurnipal, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "RhB_ABe_8_12_Allegra_between_Lagalb_and_Ospizio_Bernina.jpg",
+     "zoom": "in",
+     "credit": "Kabelleger / David Gubler, CC BY-SA 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "And to clear the line, the railway still keeps a steam rotary snowplough more than a century old, a huge spinning wheel that throws snow far from the track. Today modern machines do most of the work, but on special days the old plough still comes out, wrapped in steam.",
+   "shots": [
+    {
+     "photo": "RhB_Xrotd_9213_am_Lago_Bianco_3.jpg",
+     "zoom": "in",
+     "credit": "Kabelleger / David Gubler, CC BY-SA 3.0",
+     "w": 1.3
+    },
+    {
+     "photo": "RhB_ABe_8_12_Allegra_mit_Spurpflug_bei_Ospizio_Bernina.jpg",
+     "zoom": "in",
+     "credit": "Kabelleger / David Gubler, CC BY-SA 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "photo": "RhB_ABe_4_4_III_Am_See_Br_cke.jpg",
+     "zoom": "pan",
+     "credit": "Kabelleger / David Gubler, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "Alp Grüm",
+   "say": "On the southern side, the language changes from German and Romansh to Italian, and the railway changes too. At Alp Grüm, the Palü glacier hangs above the valley and Lago di Poschiavo shines far below.",
+   "shots": [
+    {
+     "photo": "Pal__Glacier_from_Alp_Gr_m_Station_2015.jpg",
+     "zoom": "in",
+     "credit": "Cayambe, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "Alp_Gr_m_railway_station_2022_09_27_12.jpg",
+     "zoom": "pan",
+     "credit": "Leonhard Lenz, CC0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "From here, the line throws itself down the mountain in a series of tight half circles, through galleries and a tunnel, loop after loop, down to Cavaglia and then on towards Poschiavo. From the train, you can look down and see the track you will be on a few minutes later.",
+   "shots": [
+    {
+     "photo": "Alp_Gr_m_railway_station_2022_09_27_08.jpg",
+     "zoom": "in",
+     "credit": "Leonhard Lenz, CC0",
+     "w": 1
+    },
+    {
+     "photo": "Alp_Gr_m_railway_station_2022_09_27_10.jpg",
+     "zoom": "pan",
+     "credit": "Leonhard Lenz, CC0",
+     "w": 1
+    },
+    {
+     "photo": "Cavaglia_railway_station__2026_.jpg",
+     "zoom": "in",
+     "credit": "JoachimKohler-HB, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "On the descent the trains have to hold back just as hard as they had to pull on the way up. Modern trains use their motors as brakes, turning the weight of the train back into electricity, which flows into the overhead wire for trains climbing the other way.",
+   "shots": [
+    {
+     "photo": "Alp_Gr_m_railway_station_turn_in_snow.jpg",
+     "zoom": "pan",
+     "credit": "Paradise Chronicle, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "Poschiavo_lake_from_Bernina_Express.jpg",
+     "zoom": "in",
+     "credit": "Etsius, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "photo": "Poschiavo_lake_from_Bernina_Express.jpg",
+     "zoom": "pan",
+     "credit": "Etsius, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "Poschiavo",
+   "say": "Poschiavo is the main town of the valley, a place of stone houses and Italian piazzas. Its station is also home to the line's workshop, and some of the railway's oldest machines still live here.",
+   "shots": [
+    {
+     "photo": "Poschiavo_from_Bernina_Express_1.jpg",
+     "zoom": "in",
+     "credit": "Etsius, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "CH_NB_Photoglob_Wehrli_EAD_WEHR_15493_B.jpg",
+     "zoom": "in",
+     "credit": "Jean Gaberell, public domain",
+     "w": 1
+    },
+    {
+     "photo": "Poschiavo_railway_station_2022_09_27_14.jpg",
+     "zoom": "out",
+     "credit": "Leonhard Lenz, CC0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "From here the railway runs along the lake to Le Prese and Miralago, almost level, a long breath before the last great descent.",
+   "shots": [
+    {
+     "photo": "Poschiavosee_from_Berninabahn_view_to_le_Prese_06.jpg",
+     "zoom": "pan",
+     "credit": "Asurnipal, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "Foggy_Val_Poschiavo_from_Bernina_railway.jpg",
+     "zoom": "in",
+     "credit": "Paradise Chronicle, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "Brusio",
+   "say": "And then, Brusio. The valley floor drops faster than any train can follow. A spiral tunnel was considered, but the rock was not suitable. So the engineers built the spiral out in the open.",
+   "shots": [
+    {
+     "clip": "Brusio_spiral_viaduct__2021_02_28_.webm",
+     "start": 0,
+     "credit": "Shesmax, CC BY-SA 4.0",
+     "w": 1.2
+    },
+    {
+     "photo": "SBB_Historic___F_VARIA_00002_004_Berninabahn_Kehrschleife_bei_Brusio.jpg",
+     "zoom": "in",
+     "credit": "SBB Historic, CC0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "The viaduct is one hundred and ten metres long, with nine stone arches of ten metres each, curving on a radius of just seventy metres, at the full seven percent.",
+   "shots": [
+    {
+     "clip": "Brusio_spiral_viaduct__2021_02_28_.webm",
+     "start": 85,
+     "credit": "Shesmax, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "Valposchiavo_Brusio_spiral_viaduct_08E.jpg",
+     "zoom": "out",
+     "credit": "Rikki Mitterer, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "A train enters the loop, turns a complete circle, passes beneath itself and leaves the spiral lower down. It opened on the first of July, nineteen oh eight, and trains have been circling it ever since.",
+   "shots": [
+    {
+     "photo": "RhB_ABe_4_4_III_Kreisviadukt_Brusio.jpg",
+     "zoom": "pan",
+     "credit": "Kabelleger / David Gubler, CC BY 3.0",
+     "w": 1.2
+    },
+    {
+     "clip": "Brusio_spiral_viaduct__2021_02_28_.webm",
+     "start": 100,
+     "credit": "Shesmax, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Brusio_spiral_viaduct__2021_02_28_.webm",
+     "start": 140,
+     "credit": "Shesmax, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "say": "Standing in the meadow inside the loop, you can watch a long train wrap itself around you. Its front has already passed under the viaduct while its last carriages are still up on the arches above.",
+   "shots": [
+    {
+     "clip": "Brusio_spiral_viaduct__2021_02_28_.webm",
+     "start": 45,
+     "credit": "Shesmax, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Brusio_spiral_viaduct__2021_02_28_.webm",
+     "start": 125,
+     "credit": "Shesmax, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 14,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Brusio_spiral_viaduct__2021_02_28_.webm",
+     "start": 62,
+     "credit": "Shesmax, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Brusio_spiral_viaduct__2021_02_28_.webm",
+     "start": 118,
+     "credit": "Shesmax, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "Tirano",
+   "say": "Past Brusio the valley is warm, green and Italian in everything but its border. Vineyards and chestnut trees replace the larch forests of the Engadine, and the snow fields of Ospizio Bernina already feel like another world.",
+   "shots": [
+    {
+     "photo": "Valposchiavo_Brusio_spiral_viaduct_15.jpg",
+     "zoom": "pan",
+     "credit": "Asurnipal, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "Rhb_Bernina_Express__berquert_obere_Berninabach_Br_cke.jpg",
+     "zoom": "in",
+     "credit": "Kabelleger / David Gubler, CC BY-SA 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "In its last kilometres, the line behaves more like a tramway than a mountain railway. Trains roll slowly along the road, past houses and gardens, and finally through the streets of Tirano, in Italy, where the red metre gauge trains meet the Italian main line to Milan. In about two and a half hours, the journey has gone from glaciers to palm trees.",
+   "shots": [
+    {
+     "photo": "Berninabahn_tirano_1.jpg",
+     "zoom": "in",
+     "credit": "Herbert Ortner, CC BY 4.0",
+     "w": 1
+    },
+    {
+     "photo": "20240901_Bernina_Express_train__035.jpg",
+     "zoom": "pan",
+     "credit": "Bybbisch94, CC BY 4.0",
+     "w": 1
+    },
+    {
+     "photo": "20240901_Bernina_Express_train__037.jpg",
+     "zoom": "in",
+     "credit": "Bybbisch94, CC BY 4.0",
+     "w": 1
+    },
+    {
+     "photo": "20240901_Bernina_Express_train__028.jpg",
+     "zoom": "out",
+     "credit": "Bybbisch94, CC BY 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "Rescue",
+   "say": "The beauty did not pay the bills. Building the line had cost around fifteen million Swiss francs by nineteen fifteen, and the company struggled for money for decades.",
+   "shots": [
+    {
+     "photo": "Berninabahn_500_sFr_1913.jpg",
+     "zoom": "pan",
+     "credit": "Berninabahn company, scan by EDHAC, public domain",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "In nineteen forty three the Rhaetian Railway took it over, and rebuilt and renewed the line. Today the panoramic Bernina Express sells the route to travellers from around the world.",
+   "shots": [
+    {
+     "photo": "CH_NB_Photoglob_Wehrli_EAD_WEHR_11377_B.jpg",
+     "zoom": "in",
+     "credit": "Arthur Wehrli, public domain",
+     "w": 1
+    },
+    {
+     "photo": "2011_08_02_12_04_35_Switzerland_Alp_Gr_m.jpg",
+     "zoom": "pan",
+     "credit": "Hansueli Krapf, CC BY-SA 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "In twenty ten, the first of new Allegra electric trains arrived, built for these gradients and able to run on both of the railway's power systems. Even so, the line still has to be worked with care, and the weight of a train climbing the Bernina is strictly limited.",
+   "shots": [
+    {
+     "photo": "ABe_8_12__Allegra__3511_der_RhB_erreicht_Bernina_Lagalb__2026_.jpg",
+     "zoom": "pan",
+     "credit": "JoachimKohler-HB, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "RhB_ABe_8_12_Allegra_between_Lagalb_and_Ospizio_Bernina.jpg",
+     "zoom": "out",
+     "credit": "Kabelleger / David Gubler, CC BY-SA 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "World Heritage",
+   "say": "It is not only the scenery that makes the line special. It is the way it was built, fitted carefully into the mountains, with stone viaducts, galleries and loops that follow the land instead of fighting it.",
+   "shots": [
+    {
+     "photo": "Alp_Gr_m_railway_station_2022_09_27_04.jpg",
+     "zoom": "in",
+     "credit": "Leonhard Lenz, CC0",
+     "w": 1
+    },
+    {
+     "photo": "2011_08_02_13_05_12_Switzerland_Alp_Gr_m.jpg",
+     "zoom": "pan",
+     "credit": "Hansueli Krapf, CC BY-SA 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "In two thousand eight, UNESCO inscribed the Albula and Bernina lines together as a World Heritage Site, one landscape shared between Switzerland and Italy. Three years later, the Bernina line became the first railway to appear on Google Street View.",
+   "shots": [
+    {
+     "photo": "RhB_ABe_4_4_III_Kreisviadukt_Brusio.jpg",
+     "zoom": "in",
+     "credit": "Kabelleger / David Gubler, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "photo": "RhB_ABe_4_4_III_56_and_51_Lago_Bianco.jpg",
+     "zoom": "out",
+     "credit": "Kabelleger / David Gubler, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "photo": "RhB_ABe_4_4_III_Am_See_Br_cke.jpg",
+     "zoom": "in",
+     "credit": "Kabelleger / David Gubler, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "Still running",
+   "say": "More than a century after it opened, the Bernina line still runs all year round, summer and winter, over the top of the Alps and back down to Italy, with no cogs and no rack, just steel wheels, a seven percent gradient, and a little circle of stone near Brusio. Would you ride it? Tell me in the comments, and subscribe for more journeys on the world's railways.",
+   "shots": [
+    {
+     "clip": "Brusio_spiral_viaduct__2021_02_28_.webm",
+     "start": 150,
+     "credit": "Shesmax, CC BY-SA 4.0",
+     "w": 1.2
+    },
+    {
+     "photo": "RhB_ABe_8_12_with_Bernina_Express_at_Lago_Bianco.jpg",
+     "zoom": "out",
+     "credit": "Kabelleger / David Gubler, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Brusio_spiral_viaduct__2021_02_28_.webm",
+     "start": 20,
+     "credit": "Shesmax, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.85
+    }
+   ]
+  },
+  {
+   "dur": 8,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Brusio_spiral_viaduct__2021_02_28_.webm",
+     "start": 108,
+     "credit": "Shesmax, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.8
+    }
+   ]
+  }
+ ]
+}

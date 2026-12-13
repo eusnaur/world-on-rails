@@ -81,7 +81,12 @@ def upload(tok, ep, video):
     ej = next((os.path.join(ep, n) for n in ("episode.json", "long.json") if os.path.exists(os.path.join(ep, n))), None)
     E = json.load(open(ej, encoding="utf-8")) if ej else {}
     title = read(os.path.join(ep, "title.txt"), E.get("title", ""))[:100]
-    desc = read(os.path.join(ep, "description.txt"))[:5000]
+    desc = read(os.path.join(ep, "description.txt"))
+    if "{CHAPTERS}" in desc:   # filled from the render's chapter times (CHAPTERS_FILE), or dropped
+        cf = os.environ.get("CHAPTERS_FILE", os.path.join(ep, "chapters.txt"))
+        ch = read(cf).strip() if os.path.exists(cf) else ""
+        desc = desc.replace("{CHAPTERS}", ch) if ch else desc.replace("Chapters\n{CHAPTERS}\n", "").replace("{CHAPTERS}", "")
+    desc = desc[:5000]
     tags = [t.strip() for t in read(os.path.join(ep, "tags.txt")).split(",") if t.strip()] + CFG.get("default_tags", [])
     tags = list(dict.fromkeys(tags))
     while len(",".join(tags)) > 480: tags.pop()
