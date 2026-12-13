@@ -1,0 +1,5 @@
+# Real footage fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+# photo | Commons file name | local name
+clip|Landwasserviadukt, aerial video.webm|0|165
+photo|Landwasserviadukt im Bau.JPG|landwasser_build.jpg

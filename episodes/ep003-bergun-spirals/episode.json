@@ -1,0 +1,68 @@
+{
+ "tag": "EPIC JOURNEYS #2",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "Trains in circles",
+   "say": "This train climbs a mountain by driving in circles. Inside the mountain.",
+   "cap": "This train climbs a mountain by driving in circles. Inside the mountain.",
+   "kind": "clip",
+   "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.mp4",
+   "start": 162,
+   "credit": "Capricorn4049, CC BY-SA 4.0",
+   "cx": 0.75
+  },
+  {
+   "head": "Bergün to Preda",
+   "say": "Between Bergün and Preda in the Swiss Alps, the valley rises more than four hundred metres in about six and a half kilometres as the crow flies.",
+   "cap": "Between Bergün and Preda in the Swiss Alps, the valley rises more than 400 metres in about 6.5 km as the crow flies.",
+   "kind": "clip",
+   "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.mp4",
+   "start": 0,
+   "credit": "Capricorn4049, CC BY-SA 4.0",
+   "cx": 0.55
+  },
+  {
+   "head": "Never steeper than 3.5%",
+   "say": "Far too steep. The engineers had a rule: no gradient steeper than three and a half per cent, so steam engines could climb without a rack.",
+   "cap": "Far too steep. The engineers had a rule: no gradient steeper than 3.5%, so steam engines could climb without a rack.",
+   "kind": "clip",
+   "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.mp4",
+   "start": 40,
+   "credit": "Capricorn4049, CC BY-SA 4.0",
+   "cx": 0.45
+  },
+  {
+   "head": "So they made it longer",
+   "say": "So they made the line longer. Three spiral tunnels, two curved tunnels and four viaducts, on one short stretch.",
+   "cap": "So they made the line longer. Three spiral tunnels, two curved tunnels and four viaducts, on one short stretch.",
+   "kind": "clip",
+   "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.mp4",
+   "start": 178,
+   "credit": "Capricorn4049, CC BY-SA 4.0",
+   "cx": 0.35
+  },
+  {
+   "head": "A full circle in the dark",
+   "say": "The train enters the hillside, turns a full circle in the dark, and comes out almost above the place where it went in.",
+   "cap": "The train enters the hillside, turns a full circle in the dark, and comes out almost above the place where it went in.",
+   "kind": "clip",
+   "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.mp4",
+   "start": 118,
+   "credit": "Capricorn4049, CC BY-SA 4.0",
+   "cx": 0.3
+  },
+  {
+   "head": "Every day since 1903",
+   "say": "It has worked like this since nineteen oh three. Would you ride it? Follow for a new train story every day.",
+   "cap": "It has worked like this since 1903. Would you ride it? Follow for a new train story every day.",
+   "kind": "clip",
+   "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.mp4",
+   "start": 258,
+   "credit": "Capricorn4049, CC BY-SA 4.0",
+   "cx": 0.5
+  }
+ ]
+}

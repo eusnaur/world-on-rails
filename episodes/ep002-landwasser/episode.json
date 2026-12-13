@@ -1,0 +1,78 @@
+{
+ "tag": "EPIC JOURNEYS #1",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "Straight into a cliff?",
+   "say": "This little red train is about to drive straight into a cliff. And it does it every single day.",
+   "cap": "This little red train is about to drive straight into a cliff. And it does it every single day.",
+   "kind": "clip",
+   "clip": "Landwasserviadukt__aerial_video.mp4",
+   "start": 62,
+   "credit": "Capricorn4049, CC BY-SA 4.0",
+   "cx": 0.72
+  },
+  {
+   "head": "Landwasser Viaduct",
+   "say": "This is the Landwasser Viaduct in Switzerland. Six stone arches, sixty five metres above the river, finished in nineteen oh two.",
+   "cap": "This is the Landwasser Viaduct in Switzerland. Six stone arches, 65 metres above the river, finished in 1902.",
+   "kind": "clip",
+   "clip": "Landwasserviadukt__aerial_video.mp4",
+   "start": 30,
+   "credit": "Capricorn4049, CC BY-SA 4.0",
+   "cx": 0.35
+  },
+  {
+   "img": "landwasser_build.jpg",
+   "credit": "Photographer unknown, 1902, public domain",
+   "head": "Built with no scaffolding",
+   "kind": "photo",
+   "kb": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.2
+    ]
+   ],
+   "say": "And it was built without scaffolding. The pillars rose around steel cores, and cranes lifted every stone into place.",
+   "cap": "And it was built without scaffolding. The pillars rose around steel cores, and cranes lifted every stone into place."
+  },
+  {
+   "head": "The tightest curve",
+   "say": "It is not even straight. It bends on a radius of just one hundred metres, the tightest curve on the whole line.",
+   "cap": "It is not even straight. It bends on a radius of just 100 metres, the tightest curve on the whole line.",
+   "kind": "clip",
+   "clip": "Landwasserviadukt__aerial_video.mp4",
+   "start": 115,
+   "credit": "Capricorn4049, CC BY-SA 4.0",
+   "cx": 0.45
+  },
+  {
+   "head": "Into the rock",
+   "say": "And at the far end, the track runs straight into a tunnel cut into a vertical wall of rock.",
+   "cap": "And at the far end, the track runs straight into a tunnel cut into a vertical wall of rock.",
+   "kind": "clip",
+   "clip": "Landwasserviadukt__aerial_video.mp4",
+   "start": 124,
+   "credit": "Capricorn4049, CC BY-SA 4.0",
+   "cx": 0.3
+  },
+  {
+   "head": "Would you ride it?",
+   "say": "More than a hundred and twenty years later, trains still do it every day. Would you ride it? Follow for a new train story every day.",
+   "cap": "More than 120 years later, trains still do it every day. Would you ride it? Follow for a new train story every day.",
+   "kind": "clip",
+   "clip": "Landwasserviadukt__aerial_video.mp4",
+   "start": 136,
+   "credit": "Capricorn4049, CC BY-SA 4.0",
+   "cx": 0.5
+  }
+ ]
+}

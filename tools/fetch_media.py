@@ -60,7 +60,7 @@ def main(ep):
             name, local = parts[1], parts[2]
             out = os.path.join(ep, "img", local)
             if os.path.exists(out): continue
-            print("photo", name); get(name, out + ".dl", width=3000)
+            print("photo", name); get(name, out + ".dl", width=3840)
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out + ".dl", out], check=True)
             os.remove(out + ".dl")
         time.sleep(1)
