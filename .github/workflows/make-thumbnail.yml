@@ -1,0 +1,45 @@
+name: Make a thumbnail
+# Builds EPISODE/thumbnail.jpg from EPISODE/thumb.json (a frame or photo from Commons plus curiosity text),
+# saves it in the repo with a preview on the research branch, and, if a video ID is given, sets it on that video.
+on:
+  workflow_dispatch:
+    inputs:
+      episode: {description: "Episode folder, e.g. episodes-long/lf01-albula", required: true}
+      video_id: {description: "YouTube video ID to set it on (leave empty to only make it)", required: false, default: ""}
+permissions:
+  contents: write
+concurrency: {group: thumbs, cancel-in-progress: false}
+jobs:
+  thumb:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      EP: ${{ inputs.episode }}
+      VID: ${{ inputs.video_id }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - name: Tools
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q pillow numpy
+      - name: Make it
+        run: |
+          case "$EP" in episodes/*|episodes-long/*) ;; *) echo "bad episode folder"; exit 1;; esac
+          test -f "$EP/thumb.json"
+          python3 tools/make_thumb.py "$EP" --raw
+      - name: Save it
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          id=$(basename "$EP"); cp "$EP/thumb_raw.jpg" /tmp/raw.jpg; cp "$EP/thumbnail.jpg" /tmp/th.jpg; rm -f "$EP/thumb_raw.jpg"
+          git add "$EP/thumbnail.jpg"; git commit -m "Thumbnail for $id [skip ci]" || true
+          for k in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
+          git worktree add -q /tmp/rv origin/research && cd /tmp/rv && mkdir -p review \
+            && cp /tmp/th.jpg "review/thumb-$id.jpg" && cp /tmp/raw.jpg "review/thumb-$id-raw.jpg" \
+            && git add review && git commit -qm "Thumbnail preview $id [skip ci]" && git push -q origin HEAD:research || echo "no preview saved"
+      - name: Set it on the video
+        if: ${{ inputs.video_id != '' }}
+        run: |
+          [[ "$VID" =~ ^[A-Za-z0-9_-]{11}$ ]] || { echo "bad video id"; exit 1; }
+          python3 tools/publish_youtube.py --thumbnail "$EP" "$VID" 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
