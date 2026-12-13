@@ -18,7 +18,11 @@ def get(url, binary=False):
             print("retry", e, flush=True); time.sleep(10 * (k + 1))
     raise RuntimeError("failed " + url)
 def strip(s): return re.sub(r"<[^>]+>", "", s or "").strip()
-def local(name): return re.sub(r"[^A-Za-z0-9]", "_", os.path.splitext(name)[0])
+def local(name):
+    # Non-ASCII names (e.g. Chinese) would all collapse to underscores, so add a short hash to keep them apart.
+    stem = re.sub(r"[^A-Za-z0-9]", "_", os.path.splitext(name)[0])
+    if not name.isascii(): stem = stem[:40] + "_" + __import__("hashlib").md5(name.encode()).hexdigest()[:8]
+    return stem
 LIST = f"{EP}/clips.txt" if os.path.exists(f"{EP}/clips.txt") else "request/clips.txt"
 lines = [l.strip() for l in open(LIST, encoding="utf-8") if l.strip() and not l.startswith("#")]
 credits = {}

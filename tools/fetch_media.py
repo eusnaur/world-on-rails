@@ -14,8 +14,10 @@ UA = "WorldOnRails-media-fetch/1.0 (GitHub Actions; free-licence footage for cre
 
 
 def safe(name):
-    stem = os.path.splitext(name)[0]
-    return re.sub(r"[^A-Za-z0-9]", "_", stem) + ".mp4"
+    stem = re.sub(r"[^A-Za-z0-9]", "_", os.path.splitext(name)[0])
+    if not name.isascii():  # keep non-ASCII names apart
+        stem = stem[:40] + "_" + __import__("hashlib").md5(name.encode()).hexdigest()[:8]
+    return stem + ".mp4"
 
 
 def get(name, dest, width=None):
