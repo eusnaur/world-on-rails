@@ -18,5 +18,7 @@
   "Tue 15:00",
   "Sun 15:00"
  ],
- "_schedule_note": "Times are UTC. 22:00 UTC = 5 PM New York, 2 PM Los Angeles, 10 PM London. 15:00 UTC = 10 AM New York, 7 AM Los Angeles, 3 PM London."
+ "_schedule_note": "Times are UTC. 22:00 UTC = 5 PM New York, 2 PM Los Angeles, 10 PM London. 15:00 UTC = 10 AM New York, 7 AM Los Angeles, 3 PM London.",
+ "max_video_seconds": 899,
+ "_length_note": "Long videos aim for 10:00 to 14:30. YouTube refuses uploads over 15:00 until the channel is verified."
 }

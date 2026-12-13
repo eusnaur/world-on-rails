@@ -143,9 +143,14 @@ def main(ep, preview=False):
             t += d + float(b.get("gap", E.get("gap", 0.55)))
         if os.environ.get("PLAN_ONLY"):
             np.savez(tl, voice=np.array(voice, dtype=object), times=np.array([(b["_t"], b["_d"]) for b in beats]), end=t)
-            print(f"planned {(t + 2) / 60:.1f} min", flush=True); return
+            print(f"planned {(t + 2) / 60:.1f} min", flush=True)
+            if t + 2 > 890:   # YouTube refuses uploads over 15:00 until the channel is verified
+                sys.exit(f"script runs {t + 2:.0f} s, over 14:50; shorten it")
+            return
     total = t + 2.0
     print(f"duration {total / 60:.1f} min, {len(beats)} beats", flush=True)
+    if total > 890:   # YouTube refuses uploads over 15:00 until the channel is verified
+        sys.exit(f"script runs {total:.0f} s, over 14:50; shorten it")
     # shot timeline: each beat's span is split across its shots by weight
     shots = []
     for i, b in enumerate(beats):

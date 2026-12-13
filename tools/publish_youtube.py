@@ -12,7 +12,7 @@ When SCHEDULED=true (the cron runs), the video is uploaded private and YouTube m
 next posting slot in config.json (short_slot_utc / long_slots_utc), so it goes live at the chosen time
 however long the render took. A run that finishes up to 12 hours after its slot posts straight away.
 """
-import datetime, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+import subprocess, datetime, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 
 API = "https://www.googleapis.com"
 CFG = json.load(open("config.json"))
@@ -163,6 +163,13 @@ if __name__ == "__main__":
         thumbnail(tok, sys.argv[2], sys.argv[3])
     else:
         ep, video = sys.argv[1], sys.argv[2]
+        # Channels that are not phone-verified cannot upload videos longer than 15 minutes.
+        secs = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", video],
+                                    capture_output=True, text=True).stdout.strip() or 0)
+        limit = CFG.get("max_video_seconds", 899)
+        print(f"length {int(secs // 60)}:{int(secs % 60):02d}")
+        if secs > limit:
+            sys.exit(f"::error::video is {secs:.0f} s, over the {limit} s limit for this channel (15 minutes until it is verified); shorten the script")
         check(tok)
         vid = upload(tok, ep, video)
         record(ep, vid)
