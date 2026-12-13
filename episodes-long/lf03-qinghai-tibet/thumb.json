@@ -1,0 +1,13 @@
+{
+ "style": "poster",
+ "source": {"photo": "NJ2-0033 and NJ2-0075 at Yuzhufeng Railway Station (Jul 2026).jpg"},
+ "crop": [0.4, 0.55, 1.35],
+ "inset_source": {"photo": "格尔木 NJ2-0028与NJ2-0041牵引货列下行通过三岔河大桥 04.jpg"},
+ "inset_crop": [0.5, 0.5, 1.1],
+ "inset": [0.84, 0.31, 0.22],
+ "arrow_from": [0.5, 0.2],
+ "title": ["The World's", "HIGHEST RAILWAY"],
+ "hook": [["A Train That Climbs", "white"], ["ABOVE 5,000 M", "yellow"], ["Into Thin Air!", "white"]],
+ "question": "How Did They Build It on {Frozen Ground}?",
+ "cta": ["Watch to the End", "to Reach Lhasa!"]
+}

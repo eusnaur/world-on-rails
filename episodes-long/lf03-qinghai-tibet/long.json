@@ -1,0 +1,829 @@
+{
+ "title": "The Qinghai to Tibet railway: the highest railway in the world",
+ "out": "qinghai_tibet_4k.mp4",
+ "speed": 0.9,
+ "gap": 1.2,
+ "lead": 0.0,
+ "music_seed": 63,
+ "beats": [
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "_109____NJ2__Y971______cf84119e.webm",
+     "start": 9,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1,
+     "title": "THE ROOF OF THE WORLD",
+     "sub": "The Qinghai to Tibet railway"
+    }
+   ]
+  },
+  {
+   "say": "A green train is crossing a high, empty plain. There are no trees, no towns and no fields, only grass, gravel and a line of snow capped mountains. The air outside holds barely sixty percent of the oxygen you would breathe at sea level.",
+   "shots": [
+    {
+     "clip": "_109____NJ2__Y971______cf84119e.webm",
+     "start": 18,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "_109____NJ2__Y971______cf84119e.webm",
+     "start": 30,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1.2
+    }
+   ]
+  },
+  {
+   "say": "This is the Qinghai to Tibet railway, the highest railway in the world. At its summit the track runs more than five thousand metres above the sea, higher than any mountain in the Alps. Almost two thousand kilometres long, it joins the city of Xining to Lhasa, the capital of Tibet. For most of the twentieth century, people said it could never be built. This is its story.",
+   "shots": [
+    {
+     "clip": "_________________________9c77af25.webm",
+     "start": 23,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "NJ2_0033_and_NJ2_0075_at_Yuzhufeng_Railway_Station__Jul_2026_.jpg",
+     "zoom": "pan",
+     "credit": "EY-猫.exe, CC BY 4.0",
+     "w": 1
+    },
+    {
+     "clip": "NJ2__________________4fca9f16.webm",
+     "start": 6,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 8,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "______________6e9a64f2.webm",
+     "start": 52,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "Never to Lhasa",
+   "say": "For most of history, the only ways into central Tibet were on foot, on horseback, or later by long, rough roads over the mountains. Engineers in China had dreamed of a railway since the nineteen fifties. Work on the first section, from Xining to Golmud, began in nineteen fifty eight, but it took until nineteen eighty four to open those eight hundred and fifteen kilometres.",
+   "shots": [
+    {
+     "photo": "Golmud_Station_July_2005.jpg",
+     "zoom": "in",
+     "credit": "Thomas Kraus, public domain",
+     "w": 1
+    },
+    {
+     "photo": "Qinghai_Tibet_Railway_Qinghai_China______622ceda0.jpg",
+     "zoom": "pan",
+     "credit": "Hiroki Ogawa, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "That first stretch is a journey in itself. From Xining, the line climbs west past Qinghai Lake, the largest lake in China, a vast blue saltwater sea on the high grasslands, and on across salt flats and desert to Golmud, a city that grew up as the gateway to Tibet.",
+   "shots": [
+    {
+     "photo": "Lake_Qinghai_Qinghai_Tibet_Railway_Qingh_30d030fa.jpg",
+     "zoom": "pan",
+     "credit": "Hiroki Ogawa, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "photo": "Qinghai_Tibet_Railway_Qinghai_China______8bc16019.jpg",
+     "zoom": "in",
+     "credit": "Hiroki Ogawa, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Trains still pull into Golmud through the night, and here, for decades, the railway simply stopped. Beyond Golmud stood the Kunlun mountains, and beyond them a plateau of frozen ground and thin air.",
+   "shots": [
+    {
+     "clip": "HXD1D_0034__Z21_________7680e450.webm",
+     "start": 1,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "HXD1D_0034__Z21_________7680e450.webm",
+     "start": 12,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "In the nineteen eighties, the travel writer Paul Theroux rode the trains of China for his book Riding the Iron Rooster. He wrote a famous line. The Kunlun Range, he said, is a guarantee that the railway will never get to Lhasa.",
+   "shots": [
+    {
+     "photo": "_______________6b325e17.jpg",
+     "zoom": "in",
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "_______________02_3c104d81.jpg",
+     "zoom": "out",
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "Building it",
+   "say": "He was wrong. Construction of the line from Golmud to Lhasa formally began on the twenty ninth of June, two thousand and one. It was one thousand one hundred and forty two kilometres of new railway, almost all of it across the Tibetan plateau, and tens of thousands of workers took part.",
+   "shots": [
+    {
+     "clip": "_______________f5482f97.webm",
+     "start": 4,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "Qinghai_Tibet_Railway_Tibet_China________5e3b6e8b.jpg",
+     "zoom": "pan",
+     "credit": "Hiroki Ogawa, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "The track was complete by October two thousand and five. After eight more months of testing, regular trains began running on the first of July, two thousand and six. The builders put up six hundred and seventy five bridges, about one hundred and sixty kilometres of them in all. The Golmud to Lhasa section alone cost around three point seven billion US dollars.",
+   "shots": [
+    {
+     "clip": "_________________________663a727e.webm",
+     "start": 2,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "____NJ2_0028_NJ2_0041______________01_40a19f83.jpg",
+     "zoom": "in",
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "_________________________663a727e.webm",
+     "start": 38,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Building it was a race against the seasons. On the high plateau the winters are long, dark and bitterly cold, and much of the heavy work could only be done in the short summer months, when the ground and the workers could cope. Every summer, the track pushed a little further across the plateau, from Golmud in the north and from Lhasa in the south.",
+   "shots": [
+    {
+     "clip": "HXN3_________________94771950.webm",
+     "start": 30,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "Qinghai_Tibet_Railway_Qinghai_China______6b1d965e.jpg",
+     "zoom": "pan",
+     "credit": "Hiroki Ogawa, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "NJ2__________________4fca9f16.webm",
+     "start": 18,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "Thin air",
+   "say": "The first enemy was the air itself. More than nine hundred kilometres of the line run over four thousand metres above the sea. On much of the plateau, the oxygen pressure is thirty five to forty percent lower than at sea level. Workers suffered from altitude sickness, so oxygen plants were built along the route to supply them.",
+   "shots": [
+    {
+     "photo": "Qinghai_Tibet_Railway_Qinghai_China______6b1d965e.jpg",
+     "zoom": "in",
+     "credit": "Hiroki Ogawa, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "photo": "____NJ2_0070_NJ2_0020_________________01_d9304a12.jpg",
+     "zoom": "pan",
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "The trains had to cope too. The passenger carriages were designed with the Canadian company Bombardier. They are sealed against the thin air, they add oxygen to the air inside, and each seat has its own oxygen outlet for anyone who feels unwell. The windows are tinted against the fierce sunlight of the high plateau.",
+   "shots": [
+    {
+     "photo": "Qinghai_Tibet_Railway_Carriage___14071078177.jpg",
+     "zoom": "pan",
+     "credit": "Andrew and Annemarie, CC BY-SA 2.0",
+     "w": 1
+    },
+    {
+     "photo": "Compartment_Qinghai_Tibet_Railway_Xining_70730d19.jpg",
+     "zoom": "in",
+     "credit": "Hiroki Ogawa, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "photo": "LhasaRailwayCarriage.jpg",
+     "zoom": "out",
+     "credit": "Fanghong, CC BY 2.5",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Up front, the passenger trains are hauled by diesel locomotives built for this line by General Electric in the United States, designed to keep their power in air this thin. Usually two of them work together, in a deep green livery with a yellow stripe.",
+   "shots": [
+    {
+     "clip": "_109____NJ2__Y971______cf84119e.webm",
+     "start": 10,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "____NJ2_0070_NJ2_0020_________________09_e50c81ff.jpg",
+     "zoom": "in",
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "NJ2_0074_and_0075_on_Qinghai_Tibet_Railway.jpg",
+     "zoom": "pan",
+     "credit": "Henry Chen, CC BY-SA 2.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Passengers on the way up are often told to rest, drink water and take things slowly. Outside, even the shortest walk on a station platform can leave a visitor breathless.",
+   "shots": [
+    {
+     "photo": "Compartment_Qinghai_Tibet_Railway_Xining_70730d19.jpg",
+     "zoom": "pan",
+     "credit": "Hiroki Ogawa, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "photo": "____NJ2_0070_NJ2_0020_________________09_e50c81ff.jpg",
+     "zoom": "out",
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Most travellers ride in sleeping cars, in compartments of four or six berths, watching the plateau go by for hour after hour. Many of the stations on the high section are unstaffed, little more than passing loops where one train waits for another, with a platform, a name board and nothing else for miles around.",
+   "shots": [
+    {
+     "photo": "Tangzhu_Ancient_Route_dining_car.jpg",
+     "zoom": "pan",
+     "credit": "Jpatokal, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "Tanggula_Railway_Station.jpg",
+     "zoom": "in",
+     "credit": "Bernt Rostad, CC BY 2.0",
+     "w": 1
+    },
+    {
+     "photo": "NJ2_0033_and_NJ2_0075_at_Yuzhufeng_Railway_Station__Jul_2026_.jpg",
+     "zoom": "out",
+     "credit": "EY-猫.exe, CC BY 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "NJ2__________________aacdf834.webm",
+     "start": 60,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "Frozen ground",
+   "say": "The second enemy was under the track. About five hundred and fifty kilometres of the line are laid on permafrost, ground that has stayed frozen for thousands of years. Frozen ground is strong. But if a railway embankment warms it, the ice melts, the soil turns to mud, and the track sinks and twists.",
+   "shots": [
+    {
+     "clip": "__________________a62f7111.webm",
+     "start": 14,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "__________________a62f7111.webm",
+     "start": 26,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "So the engineers set out to keep the ground cold. In some places they built the embankment from loose rock, which lets cold winter air flow through and chill the soil beneath. Elsewhere they used passive cooling, heat exchangers in the ground that draw warmth out in winter.",
+   "shots": [
+    {
+     "clip": "__________________a62f7111.webm",
+     "start": 50,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "__________________a62f7111.webm",
+     "start": 62,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "__________________a62f7111.webm",
+     "start": 74,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "And where the frozen ground was weakest, they did not build on it at all. The track runs instead on long bridges standing on piles, driven deep into the earth. Long sections of the line cross the plateau this way, a few metres above the ground.",
+   "shots": [
+    {
+     "clip": "______________6e9a64f2.webm",
+     "start": 60,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "______________6e9a64f2.webm",
+     "start": 72,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "HXN3_________________6481b81e.webm",
+     "start": 20,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "Wildlife",
+   "say": "The plateau is home to animals found almost nowhere else, among them the Tibetan antelope, which migrates across the region every year to give birth. A railway could have become a wall across its path, cutting the herds off from the places where their young are born.",
+   "shots": [
+    {
+     "photo": "Qinghai_Tibet_Railway__Qingzang_Railway__428e2366.jpg",
+     "zoom": "pan",
+     "credit": "travel oriented, CC BY-SA 2.0",
+     "w": 1
+    },
+    {
+     "photo": "Qinghai_Tibet_Railway__Qingzang_Railway__442a9725.jpg",
+     "zoom": "in",
+     "credit": "travel oriented, CC BY-SA 2.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "So the builders included thirty three passages for wildlife to cross the line, many of them beneath bridges, and construction work was organised around the migration. Today, antelope, wild asses and yaks can be seen from the train, grazing in the distance as it passes.",
+   "shots": [
+    {
+     "clip": "__________________a62f7111.webm",
+     "start": 86,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "Qinghai_Tibet_Railway_Tibet_China________5e3b6e8b.jpg",
+     "zoom": "out",
+     "credit": "Hiroki Ogawa, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "For a long stretch, the railway runs along the edge of Hoh Xil, one of the largest and emptiest nature reserves on Earth, and since twenty seventeen a UNESCO World Heritage Site. Each summer, female antelope cross the plateau to the lakes of Hoh Xil to have their young, and then return.",
+   "shots": [
+    {
+     "photo": "Qinghai_Tibet_Railway__Qingzang_Railway__442a9725.jpg",
+     "zoom": "pan",
+     "credit": "travel oriented, CC BY-SA 2.0",
+     "w": 1
+    },
+    {
+     "clip": "__________________a62f7111.webm",
+     "start": 100,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "The antelope's story has a hopeful turn. In the nineteen nineties they were hunted close to disaster for their fine wool. Protection worked. In twenty sixteen, the Tibetan antelope was moved from endangered to near threatened, as its numbers recovered.",
+   "shots": [
+    {
+     "photo": "Qinghai_Tibet_Railway__Qingzang_Railway__428e2366.jpg",
+     "zoom": "in",
+     "credit": "travel oriented, CC BY-SA 2.0",
+     "w": 1
+    },
+    {
+     "clip": "______________6e9a64f2.webm",
+     "start": 84,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 8,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "NJ2__Z9823________________a28e8bb7.webm",
+     "start": 4,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "Kunlun",
+   "say": "Riding the line today, the first hours out of Golmud are a slow climb up a long, dry valley, through desert canyons and over tall bridges like this one at Sanchahe, standing on concrete pillars across a deep gorge.",
+   "shots": [
+    {
+     "clip": "_________________________663a727e.webm",
+     "start": 14,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "NJ2__________________4fca9f16.webm",
+     "start": 30,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "____NJ2_0028_NJ2_0041______________04_848c9a94.jpg",
+     "zoom": "pan",
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Then the mountains close in. The line crosses the Kunlun mountains, the barrier that Theroux believed could never be passed. At the Kunlun Pass the track climbs to more than four thousand seven hundred metres, and freight trains are hauled up here by two or three locomotives together, working hard in the thin air.",
+   "shots": [
+    {
+     "clip": "NJ2__________________aacdf834.webm",
+     "start": 20,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "HXN3_________________94771950.webm",
+     "start": 16,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "____NJ2_0070_NJ2_0020_________________02_a10ae089.jpg",
+     "zoom": "in",
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "They pass beneath snowy summits like Yuzhu Peak, then come out onto the plateau proper, a land of wide river beds, braided streams and endless grassland.",
+   "shots": [
+    {
+     "clip": "NJ2__Z9823________________a28e8bb7.webm",
+     "start": 20,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "____NJ2_________________04_dea12fac.jpg",
+     "zoom": "pan",
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "____NJ2_________________05_a84676e8.jpg",
+     "zoom": "in",
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "Rivers",
+   "say": "Some of those streams are the very beginnings of great rivers. The railway crosses the Chumar and the Tuotuo, high plateau rivers that are among the headwaters of the Yangtze, the longest river in Asia.",
+   "shots": [
+    {
+     "clip": "______________6e9a64f2.webm",
+     "start": 100,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "______________6e9a64f2.webm",
+     "start": 116,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Here they are shallow, braided channels spread across gravel plains, crossed on long concrete bridges. Thousands of kilometres downstream, the same water flows past Shanghai and into the sea. In summer the channels run full with meltwater from the glaciers and snowfields of the mountains around them. In winter, much of the water freezes, and the riverbeds turn white.",
+   "shots": [
+    {
+     "clip": "_________________________9c77af25.webm",
+     "start": 24,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.8
+    },
+    {
+     "clip": "HXN3_________________6481b81e.webm",
+     "start": 40,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___HXN3____________5795393c.webm",
+     "start": 30,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "HXN3_________________6481b81e.webm",
+     "start": 60,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "Tanggula",
+   "say": "Then comes the summit. At the Tanggula Pass, the track reaches five thousand and seventy two metres above sea level, the highest point on any railway on Earth. Nearby, Tanggula station, at five thousand and sixty eight metres, is the highest railway station in the world.",
+   "shots": [
+    {
+     "photo": "Tanggula_Railway_Station_20240522.jpg",
+     "zoom": "pan",
+     "credit": "Schwalbe, CC BY 4.0",
+     "w": 1
+    },
+    {
+     "photo": "Tanggula_Railway_Station.jpg",
+     "zoom": "in",
+     "credit": "Bernt Rostad, CC BY 2.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Not far away, the Fenghuoshan tunnel, one thousand three hundred and thirty eight metres long, was bored through frozen rock at a height of four thousand nine hundred and five metres, the highest railway tunnel in the world.",
+   "shots": [
+    {
+     "photo": "HXN3_______________72935a6c.jpg",
+     "zoom": "in",
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___HXN3____________5795393c.webm",
+     "start": 8,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "_______________f5482f97.webm",
+     "start": 20,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "Into Tibet",
+   "say": "Beyond the pass, the line runs down into Tibet. Near Cuona Lake, at four thousand five hundred and ninety four metres, the track runs right along the shore, and the lake's still, blue water reflects the mountains beyond.",
+   "shots": [
+    {
+     "photo": "4_594m_Lake_Cuona_Railway_Station_Qingha_27face13.jpg",
+     "zoom": "in",
+     "credit": "Hiroki Ogawa, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "photo": "4_594m_Lake_Cuona_Qinghai_Tibet_Railway__473ea654.jpg",
+     "zoom": "pan",
+     "credit": "Hiroki Ogawa, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "photo": "4_594m_Lake_Cuona_Qinghai_Tibet_Railway__f9ba2a69.jpg",
+     "zoom": "out",
+     "credit": "Hiroki Ogawa, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Along the shore, rows of fences and green nets hold back the drifting sand, one more way the railway defends itself on the plateau.",
+   "shots": [
+    {
+     "photo": "4_594m_Lake_Cuona_Qinghai_Tibet_Railway__a35ec8b4.jpg",
+     "zoom": "pan",
+     "credit": "Hiroki Ogawa, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "photo": "4_594m_Lake_Cuona_Qinghai_Tibet_Railway__1f08780d.jpg",
+     "zoom": "in",
+     "credit": "Hiroki Ogawa, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Just past the lake, trains reach Amdo, a station at four thousand seven hundred and two metres, and later Nagqu, the largest town on the high plateau section. From here the line follows the valleys south. Grassland gives way to villages and monasteries, the air grows a little thicker, and finally the train drops into the valley of the Lhasa River.",
+   "shots": [
+    {
+     "photo": "Amdo_railway_station_____between_Lhasa_a_0d5be35e.jpg",
+     "zoom": "in",
+     "credit": "Mondo79, CC BY 2.0",
+     "w": 1
+    },
+    {
+     "photo": "Qinghai_Tibet_Railway_Tibet_China________5e3b6e8b.jpg",
+     "zoom": "pan",
+     "credit": "Hiroki Ogawa, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "Lhasa",
+   "say": "The journey ends in Lhasa, one thousand nine hundred and fifty six kilometres from Xining, at a station built in the shadow of the mountains that ring the city. The last big bridge carries the line across the Lhasa River to the station, which faces the old city from the south bank. For the first time, Lhasa was joined to the rest of China by rail.",
+   "shots": [
+    {
+     "photo": "______33a5bc4c.jpg",
+     "zoom": "pan",
+     "credit": "Coolmanjackey, CC BY-SA 3.0",
+     "w": 1
+    },
+    {
+     "photo": "Lhasa_Railway_Station_Tibet_China________6887b11f.jpg",
+     "zoom": "in",
+     "credit": "Hiroki Ogawa, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Through trains now arrive from Beijing, Shanghai, Chengdu and other cities, and the trip from Xining takes around a day. Freight trains bring in fuel, building materials and goods that once came by truck over the mountains.",
+   "shots": [
+    {
+     "photo": "Lhasa_Railway_Station__Tibet.jpg",
+     "zoom": "pan",
+     "credit": "钉钉, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "3_650m_Lhasa_Railway_Station_Qinghai_Tib_19498840.jpg",
+     "zoom": "in",
+     "credit": "Hiroki Ogawa, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "Change",
+   "say": "The railway has changed Tibet. Supporters point to cheaper goods, more visitors and new jobs. Critics have worried about its effects on the fragile environment of the plateau, and on Tibetan culture, as more people and money arrive from the rest of China.",
+   "shots": [
+    {
+     "clip": "_109____NJ2__Y971______cf84119e.webm",
+     "start": 36,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "______________6e9a64f2.webm",
+     "start": 130,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Either way, the line has kept growing. A branch to Shigatse, Tibet's second city, opened in two thousand and fourteen, and in twenty twenty one an electric line opened east from Lhasa to Nyingchi, bringing fast modern trains to Tibet for the first time. More lines are being built across the plateau.",
+   "shots": [
+    {
+     "clip": "___HXN3____________5795393c.webm",
+     "start": 50,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "2020_________b5ed8c6c.jpg",
+     "zoom": "in",
+     "credit": "BMSBridge, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "Outro",
+   "say": "Paul Theroux was wrong about the Kunlun mountains. But he also wrote something else about Tibet that still rings true. I thought I liked railways, he said, until I saw Tibet, and then I realised that I liked wilderness much more.",
+   "shots": [
+    {
+     "clip": "NJ2__Z9823________________a28e8bb7.webm",
+     "start": 32,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "_______________02_3c104d81.jpg",
+     "zoom": "in",
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "On the Qinghai to Tibet railway, you can have both. Would you ride it? Tell me in the comments, and subscribe for more journeys on the world's railways.",
+   "shots": [
+    {
+     "clip": "_109____NJ2__Y971______cf84119e.webm",
+     "start": 24,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "_________________________9c77af25.webm",
+     "start": 27,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1.3
+    }
+   ]
+  },
+  {
+   "dur": 8,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "______________6e9a64f2.webm",
+     "start": 140,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  }
+ ]
+}
