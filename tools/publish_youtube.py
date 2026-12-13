@@ -1,0 +1,139 @@
+#!/usr/bin/env python3
+"""Upload one rendered Short to YouTube with the Data API (standard library only).
+
+  python3 tools/publish_youtube.py --check                    # token works? prints the channel name
+  python3 tools/publish_youtube.py episodes/<id> VIDEO.mp4    # upload, set thumbnail, record in state/
+
+Secrets (GitHub > Settings > Secrets and variables > Actions):
+  YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
+Fixed settings come from config.json: public, not made for kids, AI disclosure on.
+"""
+import datetime, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+
+API = "https://www.googleapis.com"
+CFG = json.load(open("config.json"))
+
+
+def req(method, url, token=None, data=None, headers=None, raw=False):
+    h = dict(headers or {})
+    if token: h["Authorization"] = "Bearer " + token
+    r = urllib.request.Request(url, data=data, method=method, headers=h)
+    try:
+        with urllib.request.urlopen(r, timeout=600) as resp:
+            body = resp.read()
+            return (resp, body) if raw else (json.loads(body) if body else {})
+    except urllib.error.HTTPError as e:
+        msg = e.read().decode("utf-8", "replace")
+        raise SystemExit(f"{method} {url.split('?')[0]} failed: HTTP {e.code}\n{msg[:2000]}")
+
+
+def access_token():
+    for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"):
+        if not os.environ.get(k): raise SystemExit(f"missing secret {k}")
+    data = urllib.parse.urlencode({"client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
+                                   "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
+    return req("POST", "https://oauth2.googleapis.com/token", data=data,
+               headers={"Content-Type": "application/x-www-form-urlencoded"})["access_token"]
+
+
+def check(tok):
+    j = req("GET", f"{API}/youtube/v3/channels?part=snippet&mine=true", tok)
+    items = j.get("items", [])
+    if not items: raise SystemExit("token works but no channel found for it")
+    sn = items[0]["snippet"]
+    print(f"Token OK. Channel: {sn['title']} ({sn.get('customUrl', '')})")
+    want = CFG.get("channel_handle", "").lower()
+    if want and sn.get("customUrl", "").lower() != want:
+        raise SystemExit(f"This token is for {sn.get('customUrl')}, not {want}. Redo the sign-in and pick World on Rails.")
+
+
+def read(p, default=""):
+    return open(p, encoding="utf-8").read().strip() if os.path.exists(p) else default
+
+
+def upload(tok, ep, video):
+    ej = next((os.path.join(ep, n) for n in ("episode.json", "long.json") if os.path.exists(os.path.join(ep, n))), None)
+    E = json.load(open(ej, encoding="utf-8")) if ej else {}
+    title = read(os.path.join(ep, "title.txt"), E.get("title", ""))[:100]
+    desc = read(os.path.join(ep, "description.txt"))[:5000]
+    tags = [t.strip() for t in read(os.path.join(ep, "tags.txt")).split(",") if t.strip()] + CFG.get("default_tags", [])
+    tags = list(dict.fromkeys(tags))
+    while len(",".join(tags)) > 480: tags.pop()
+    meta = {
+        "snippet": {"title": title, "description": desc, "tags": tags, "categoryId": CFG.get("category_id", "19"),
+                    "defaultLanguage": CFG.get("language", "en"), "defaultAudioLanguage": CFG.get("language", "en")},
+        "status": {"privacyStatus": CFG.get("privacy", "public"), "selfDeclaredMadeForKids": bool(CFG.get("made_for_kids", False)),
+                   "containsSyntheticMedia": bool(CFG.get("ai_disclosure", True)), "embeddable": True, "license": "youtube"},
+    }
+    size = os.path.getsize(video)
+    notify = "true" if CFG.get("notify_subscribers", True) else "false"
+    resp, _ = req("POST", f"{API}/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status&notifySubscribers={notify}", tok,
+                  data=json.dumps(meta).encode(), raw=True,
+                  headers={"Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Type": "video/mp4",
+                           "X-Upload-Content-Length": str(size)})
+    loc = resp.headers["Location"]
+    print(f"uploading {size / 1e6:.1f} MB")
+    CH = 64 * 1024 * 1024   # resumable upload in 64 MB pieces, so long 4K videos never sit in memory
+    pos, j = 0, None
+    with open(video, "rb") as f:
+        while pos < size:
+            f.seek(pos); chunk = f.read(CH); end = pos + len(chunk) - 1
+            for attempt in range(6):
+                r = urllib.request.Request(loc, data=chunk, method="PUT", headers={
+                    "Authorization": "Bearer " + tok, "Content-Length": str(len(chunk)),
+                    "Content-Range": f"bytes {pos}-{end}/{size}"})
+                try:
+                    with urllib.request.urlopen(r, timeout=900) as resp:
+                        j = json.loads(resp.read() or b"{}"); pos = size; break
+                except urllib.error.HTTPError as e:
+                    if e.code == 308:   # piece stored, more to send
+                        rng = e.headers.get("Range"); pos = int(rng.split("-")[1]) + 1 if rng else 0; break
+                    if attempt == 5 or e.code < 500: raise SystemExit(f"upload failed: HTTP {e.code} {e.read()[:500]}")
+                except Exception as e:
+                    if attempt == 5: raise SystemExit(f"upload failed: {e}")
+                print("upload retry", attempt + 1); time.sleep(15 * (attempt + 1))
+            print(f"  {min(pos, size) / 1e6:.0f} of {size / 1e6:.0f} MB", flush=True)
+    vid = j["id"]; print("uploaded:", f"https://youtu.be/{vid}")
+    st = j.get("status", {})
+    print("privacy", st.get("privacyStatus"), "| made for kids", st.get("selfDeclaredMadeForKids"),
+          "| AI disclosure", st.get("containsSyntheticMedia"))
+    return vid
+
+
+def thumbnail(tok, ep, vid):
+    th = next((os.path.join(ep, n) for n in ("thumbnail.png", "thumbnail.jpg") if os.path.exists(os.path.join(ep, n))), None)
+    if not th: print("no thumbnail, YouTube picks a frame"); return
+    for _ in range(40):   # Shorts thumbnails can be set once processing has finished
+        j = req("GET", f"{API}/youtube/v3/videos?part=processingDetails,status&id={vid}", tok)
+        ps = (j.get("items") or [{}])[0].get("processingDetails", {}).get("processingStatus")
+        if ps in ("succeeded", "failed", "terminated"): break
+        time.sleep(30)
+    print("processing:", ps)
+    data = open(th, "rb").read()
+    try:
+        req("POST", f"{API}/upload/youtube/v3/thumbnails/set?videoId={vid}", tok, data=data,
+            headers={"Content-Type": "image/jpeg" if th.endswith(".jpg") else "image/png", "Content-Length": str(len(data))})
+        print("thumbnail set")
+    except SystemExit as e:
+        print("::warning::thumbnail not set (the channel may need phone verification):", str(e)[:400])
+
+
+def record(ep, vid):
+    p = "state/posted.json"
+    s = json.load(open(p)) if os.path.exists(p) else {}
+    s[os.path.basename(ep.rstrip("/"))] = {"video_id": vid, "posted_at": datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "via": "API"}
+    json.dump(s, open(p, "w"), indent=1)
+
+
+if __name__ == "__main__":
+    tok = access_token()
+    if sys.argv[1] == "--check":
+        check(tok)
+    else:
+        ep, video = sys.argv[1], sys.argv[2]
+        check(tok)
+        vid = upload(tok, ep, video)
+        record(ep, vid)
+        thumbnail(tok, ep, vid)
+        if os.environ.get("GITHUB_STEP_SUMMARY"):
+            open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(f"Posted https://youtu.be/{vid}\n")

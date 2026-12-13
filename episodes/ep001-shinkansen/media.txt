@@ -1,0 +1,7 @@
+# Real footage fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+# photo | Commons file name | local name   (photos may also be committed in img/)
+clip|Shinkansen N700 Series Bullet Train Tokyo Station by Don Ramey Logan.webm|0|20
+clip|Nishi-Kyushu Shinkansen N700S-8000 set Y3 Kamome at Isahaya Station 2022-10-23.webm|0|40
+clip|Shinkansen E2, E3, E4, E5, E6 and H5.webm|0|90
+clip|Tokyo to Kyoto on the bullet train by Don Ramey Logan.webm|120|60

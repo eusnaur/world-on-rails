@@ -1,0 +1,123 @@
+name: Weekly long video
+# Every Saturday at 16:00 UTC (8 AM Pacific) this renders the next folder in episodes-long/
+# in 4K from free Wikimedia Commons footage (6 parallel parts) and posts it to World on Rails.
+# The schedule does nothing until the repository variable POSTING_ENABLED is true.
+# Run it by hand (Actions > Weekly long video > Run workflow): "dry-run" renders and checks the
+# YouTube sign-in without posting; "publish" posts the chosen episode now.
+on:
+  schedule:
+    - cron: "0 16 * * 6"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "dry-run = render and check sign-in only; publish = post it"
+        type: choice
+        options: [dry-run, publish]
+        default: dry-run
+      episode:
+        description: "Folder in episodes-long (empty = next in the queue)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency: weekly-long
+env:
+  KOKORO_DIR: ${{ github.workspace }}/models/kokoro-multi-lang-v1_0
+  EPISODES_DIR: episodes-long
+jobs:
+  plan:
+    if: github.event_name == 'workflow_dispatch' || vars.POSTING_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    outputs:
+      id: ${{ steps.pick.outputs.id }}
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pick the episode
+        id: pick
+        run: python3 tools/next_episode.py "${{ inputs.episode }}" | tee -a "$GITHUB_OUTPUT"
+      - name: Check the YouTube sign-in
+        if: steps.pick.outputs.id != ''
+        run: python3 tools/publish_youtube.py --check
+      - name: Install free tools
+        if: steps.pick.outputs.id != ''
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-inter libcairo2-dev pkg-config
+          python3 -m pip install -q pillow numpy pycairo sherpa-onnx soundfile
+      - uses: actions/cache@v4
+        if: steps.pick.outputs.id != ''
+        with: { path: models/kokoro-multi-lang-v1_0, key: kokoro-multi-lang-v1_0 }
+      - name: Kokoro voice model (first run only)
+        if: steps.pick.outputs.id != ''
+        run: |
+          if [ ! -f models/kokoro-multi-lang-v1_0/model.onnx ]; then
+            mkdir -p models && cd models
+            curl -sSL -o k.tar.bz2 https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-multi-lang-v1_0.tar.bz2
+            tar xjf k.tar.bz2 && rm k.tar.bz2
+          fi
+      - name: Fetch footage (4K video, photos at 4K width)
+        if: steps.pick.outputs.id != ''
+        run: cp -r "episodes-long/${{ steps.pick.outputs.id }}" ep && python3 longform/fetch_long.py ep
+      - name: Narrate and plan the timeline
+        if: steps.pick.outputs.id != ''
+        run: PLAN_ONLY=1 python3 longform/render_long.py ep
+      - uses: actions/upload-artifact@v4
+        if: steps.pick.outputs.id != ''
+        with: { name: ep, path: ep, retention-days: 3, compression-level: 0 }
+  shots:
+    needs: plan
+    if: needs.plan.outputs.id != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy: { fail-fast: false, matrix: { part: [0, 1, 2, 3, 4, 5] } }
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-inter libcairo2-dev pkg-config
+          python3 -m pip install -q pillow numpy pycairo sherpa-onnx soundfile
+      - uses: actions/download-artifact@v4
+        with: { name: ep, path: ep }
+      - name: Render my share of the shots
+        run: PART=${{ matrix.part }}/6 SEGDIR=segs python3 longform/render_long.py ep
+      - uses: actions/upload-artifact@v4
+        with: { name: 'segs-${{ matrix.part }}', path: segs, retention-days: 3, compression-level: 0 }
+  publish:
+    needs: [plan, shots]
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      PUBLISH: ${{ github.event_name == 'schedule' || inputs.mode == 'publish' }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-inter libcairo2-dev pkg-config
+          python3 -m pip install -q pillow numpy pycairo sherpa-onnx soundfile
+      - uses: actions/download-artifact@v4
+        with: { name: ep, path: ep }
+      - uses: actions/download-artifact@v4
+        with: { pattern: segs-*, path: segs, merge-multiple: true }
+      - name: Join shots, mix narration and music
+        run: |
+          ASSEMBLE=1 SEGDIR=segs python3 longform/render_long.py ep
+          f=ep/$(python3 -c "import json;print(json.load(open('ep/long.json')).get('out','long_4k.mp4'))")
+          echo "VIDEO=$f" >> "$GITHUB_ENV"
+          ffprobe -v error -show_entries stream=width,height,codec_name -show_entries format=duration,size -of compact "$f"
+      - name: Keep the 4K video for 7 days (Actions > this run > Artifacts)
+        uses: actions/upload-artifact@v4
+        with: { name: '${{ needs.plan.outputs.id }}-4k', path: '${{ env.VIDEO }}', retention-days: 7, compression-level: 0 }
+      - name: Post to YouTube
+        if: env.PUBLISH == 'true'
+        run: python3 tools/publish_youtube.py "episodes-long/${{ needs.plan.outputs.id }}" "$VIDEO"
+      - name: Save what was posted
+        if: env.PUBLISH == 'true'
+        run: |
+          git config user.name "post-bot"; git config user.email "post-bot@users.noreply.github.com"
+          git add state
+          git diff --cached --quiet || (git commit -m "Posted ${{ needs.plan.outputs.id }}" && git pull --rebase && git push)

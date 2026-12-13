@@ -1,0 +1,18 @@
+name: Check YouTube sign-in
+# Quick test that the three secrets give an access token for World on Rails. Posts nothing.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['request/check.txt']
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/publish_youtube.py --check | tee -a "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,5 @@
+models/
+ep/
+segs/
+*.mp4
+__pycache__/

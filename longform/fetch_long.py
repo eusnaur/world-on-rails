@@ -1,0 +1,53 @@
+"""Fetch the chosen Commons clips and photos at source resolution (max 2160 lines) into EP/clips and EP/img.
+request/clips.txt lines:  clip|Commons file name|start|seconds   or   photo|Commons file name
+Writes EP/credits.json with author and licence for each file."""
+import json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
+UA = "WorldOnRailsFootageFetch/1.1 (free-licence footage for credited videos) python-urllib/3"
+API = "https://commons.wikimedia.org/w/api.php?"
+EP = sys.argv[1] if len(sys.argv) > 1 else "ep"
+os.makedirs(f"{EP}/clips", exist_ok=True); os.makedirs(f"{EP}/img", exist_ok=True)
+def get(url, binary=False):
+    for k in range(8):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=300) as r:
+                return r.read() if binary else json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            wait = max(int(e.headers.get("Retry-After") or 0), 5 * (k + 1))
+            print("retry", e, "wait", wait, flush=True); time.sleep(wait)
+        except Exception as e:
+            print("retry", e, flush=True); time.sleep(10 * (k + 1))
+    raise RuntimeError("failed " + url)
+def strip(s): return re.sub(r"<[^>]+>", "", s or "").strip()
+def local(name): return re.sub(r"[^A-Za-z0-9]", "_", os.path.splitext(name)[0])
+LIST = f"{EP}/clips.txt" if os.path.exists(f"{EP}/clips.txt") else "request/clips.txt"
+lines = [l.strip() for l in open(LIST, encoding="utf-8") if l.strip() and not l.startswith("#")]
+credits = {}
+for line in lines:
+    kind, name, *rest = line.split("|")
+    time.sleep(0.5)
+    q = dict(action="query", prop="imageinfo", iiprop="url|size|extmetadata", titles="File:" + name,
+             iiextmetadatafilter="LicenseShortName|Artist", format="json", formatversion="2")
+    if kind == "photo": q["iiurlwidth"] = 3840  # Wikimedia asks for its standard thumbnail sizes instead of large originals
+    j = get(API + urllib.parse.urlencode(q))
+    ii = j["query"]["pages"][0]["imageinfo"][0]; m = ii.get("extmetadata", {})
+    by = strip(m.get("Artist", {}).get("value"))[:60]; lic = strip(m.get("LicenseShortName", {}).get("value"))
+    raw = f"/tmp/raw_{local(name)}"
+    src = ii.get("thumburl") if kind == "photo" and (ii.get("width") or 0) > 3840 else ii["url"]
+    if not os.path.exists(raw): open(raw, "wb").write(get(src, binary=True)); time.sleep(3)
+    if kind == "clip":
+        out = f"{EP}/clips/{local(name)}{os.path.splitext(name)[1].lower()}"
+        if not os.path.exists(out): os.replace(raw, out)
+    else:
+        out = f"{EP}/img/{local(name)}.jpg"
+        try:
+            from PIL import Image
+            Image.MAX_IMAGE_PIXELS = None
+            im = Image.open(raw); im = im.convert("RGB") if im.mode != "I;16" else im.point(lambda v: v / 256).convert("RGB")
+            if im.width > 6000: im = im.resize((6000, round(im.height * 6000 / im.width)), Image.LANCZOS)
+            im.save(out, quality=94)
+        except Exception as e:
+            print("PIL failed, trying ffmpeg", e, flush=True)
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-vf", "scale='min(6000,iw)':-2", "-q:v", "2", out], check=True)
+    credits[os.path.basename(out)] = {"file": name, "by": by, "lic": lic, "w": ii.get("width"), "h": ii.get("height")}
+    print("ok", kind, name, ii.get("width"), ii.get("height"), lic, flush=True)
+json.dump(credits, open(f"{EP}/credits.json", "w"), indent=1, ensure_ascii=False)

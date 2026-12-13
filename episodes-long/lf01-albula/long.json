@@ -1,0 +1,679 @@
+{
+ "title": "The Albula line: the railway that spirals through the Alps",
+ "out": "albula_4k.mp4",
+ "speed": 0.92,
+ "gap": 1.2,
+ "lead": 0.0,
+ "music_seed": 23,
+ "beats": [
+  {
+   "dur": 8,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Landwasserviadukt__aerial_video.webm",
+     "start": 62,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1,
+     "title": "THE ALBULA LINE",
+     "sub": "The railway that spirals through the Alps"
+    }
+   ]
+  },
+  {
+   "say": "A little red train is crossing a stone bridge sixty five metres above a river. At the far end of the bridge there is no station and no open track. There is only a sheer wall of rock, and the train disappears straight into it. This is the Landwasser Viaduct, on one of the most extraordinary mountain railways ever built. In just over sixty kilometres, it climbs from the valleys of eastern Switzerland to the glamour of St. Moritz, through spirals, loops and tunnels that turn back on themselves inside the mountains. This is the story of the Albula line.",
+   "shots": [
+    {
+     "clip": "Landwasserviadukt__aerial_video.webm",
+     "start": 30,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Landwasserviadukt__aerial_video.webm",
+     "start": 66,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1.2
+    },
+    {
+     "clip": "Landwasserviadukt__aerial_video.webm",
+     "start": 116,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 302,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 16,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Landwasserviadukt__aerial_video.webm",
+     "start": 125,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Landwasserviadukt__aerial_video.webm",
+     "start": 131,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.85
+    }
+   ]
+  },
+  {
+   "say": "At the end of the eighteen hundreds, the high valleys of the Graubünden, in the far east of Switzerland, were a world apart. The Engadine, with St. Moritz at its heart, was becoming famous for its mountain air and its winter season. But getting there meant a long, slow journey over high mountain passes by horse drawn coach. A railway would change everything, if one could be built. Between the valley floor at Thusis and the Engadine stood the Albula range, and the railway would have to climb more than a thousand metres to cross it.",
+   "shots": [
+    {
+     "photo": "Bahnhof_St__Moritz_und_Hotel_La_Margna__1908__CH_NB_Photoglob_Wehrli_EAD_WEHR_15233_B.jpg",
+     "zoom": "in",
+     "credit": "Jean Gaberell, 1908, public domain",
+     "w": 1
+    },
+    {
+     "clip": "Mistail__aerial_video.webm",
+     "start": 84,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.8
+    },
+    {
+     "photo": "ETH_BIB_St__Moritz__Bahnhof_Hotels_aus_200_m_Inlandfl_ge_LBS_MH01_001506.jpg",
+     "zoom": "pan",
+     "credit": "Walter Mittelholzer, 1919, public domain",
+     "w": 1
+    },
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 420,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    }
+   ],
+   "chapter": "A canton cut off"
+  },
+  {
+   "say": "The Rhaetian Railway chose narrow metre gauge track, which can follow tighter curves than a standard line and costs far less to build in the mountains. And its engineers set themselves a firm limit. No gradient on the main line would be steeper than three and a half per cent, so that steam locomotives could haul their trains up without help from a rack. That single rule shaped everything that followed. Where the mountain rose too steeply, the railway could not simply go straight up. It would have to find a longer way.",
+   "shots": [
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 40,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 128,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Mistail__aerial_video.webm",
+     "start": 98,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.8
+    },
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 68,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    }
+   ],
+   "chapter": "Rules for the mountain"
+  },
+  {
+   "say": "The line was led by the engineer Friedrich Hennings. Construction began in eighteen ninety eight, and gangs of workers spread out along the route, cutting ledges into the slopes, building walls and boring tunnels.",
+   "shots": [
+    {
+     "photo": "CH_NB_Photoglob_Wehrli_EAD_WEHR_14930_B.jpg",
+     "zoom": "in",
+     "credit": "Arthur Wehrli, 1908, public domain",
+     "w": 1
+    },
+    {
+     "photo": "CH_NB_Photoglob_Wehrli_EAD_WEHR_14929_B.jpg",
+     "zoom": "out",
+     "credit": "Arthur Wehrli, 1908, public domain",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "The most famous structure on the line stands between Schmitten and Filisur, where the railway has to leap across the deep gorge of the Landwasser river. The engineer Alexander Acatos designed a viaduct of dark limestone with six arches, each about twenty metres wide, resting on five tall pillars.",
+   "shots": [
+    {
+     "clip": "Landwasserviadukt__aerial_video.webm",
+     "start": 40,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "1137_Landwasser.webm",
+     "start": 2,
+     "credit": "FkMohr, CC BY-SA 3.0 DE",
+     "w": 1,
+     "speed": 0.9
+    },
+    {
+     "photo": "Landwasserviadukt_from_viewpoint_south_2022_09_25_08.jpg",
+     "zoom": "out",
+     "credit": "Leonhard Lenz, CC0",
+     "w": 1
+    }
+   ],
+   "chapter": "The Landwasser Viaduct"
+  },
+  {
+   "say": "Work began in March nineteen oh one. Remarkably, it was built without scaffolding. Instead, the pillars were built up around a steel core, and cranes lifted the stone into place. By nineteen oh two the bridge was finished. It took about nine thousand two hundred cubic metres of stone masonry, built by the firm Müller and Zeerleder.",
+   "shots": [
+    {
+     "photo": "Landwasserviadukt_im_Bau.jpg",
+     "zoom": "in",
+     "credit": "Photographer unknown, 1902, public domain",
+     "w": 1.4
+    },
+    {
+     "photo": "Viewpoint_south_Landwasserviadukt_2022_09_25_01.jpg",
+     "zoom": "pan",
+     "credit": "Leonhard Lenz, CC0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "It is not straight. The viaduct curves with a radius of just one hundred metres, the tightest curve on the whole railway. And at its far end it runs directly into the Landwasser Tunnel, two hundred and sixteen metres long, its mouth cut into a vertical cliff. From the air, it looks almost impossible. Trains still cross it every day, more than a century later.",
+   "shots": [
+    {
+     "clip": "Landwasserviadukt__aerial_video.webm",
+     "start": 71,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Landwasserviadukt__aerial_video.webm",
+     "start": 84,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "RhB_Ge_4_4_II_614_Glacier_Express_on_Landwasser_Viaduct.jpg",
+     "zoom": "in",
+     "credit": "Kabelleger / David Gubler, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 18,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Landwasserviadukt__aerial_video.webm",
+     "start": 140,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.85
+    },
+    {
+     "clip": "Landwasserviadukt__aerial_video.webm",
+     "start": 151,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Beyond Filisur, the line climbs to the village of Bergün. And here the engineers met their hardest problem. Between Bergün and Preda, the valley rises more than four hundred metres, and the two places are only about six and a half kilometres apart as the crow flies. That is far too steep for a train limited to three and a half per cent.",
+   "shots": [
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 0,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 318,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "ETH_BIB_Albulabahn_RhB_Berg_n_Preda__Blick_nach_S_dost__Preda_LBS_H1_018110.jpg",
+     "zoom": "pan",
+     "credit": "Werner Friedli, ETH Library, CC BY-SA 4.0",
+     "w": 1
+    }
+   ],
+   "chapter": "The spirals of Bergün"
+  },
+  {
+   "say": "So the engineers made the railway longer. They sent it back and forth across the valley and wound it in circles inside the mountain. On this short stretch there are three spiral tunnels, two curved tunnels and four viaducts. In a spiral tunnel, the train enters the mountain, turns a full circle in the dark while climbing steadily, and comes out again almost above the place where it went in.",
+   "shots": [
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 338,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 358,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 118,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 199,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Building them was hard and cold work. In the Rugnux spiral tunnels, the miners were held up by water pouring out of the rock at just four degrees.",
+   "shots": [
+    {
+     "photo": "CH_NB_Photoglob_Wehrli_EAD_WEHR_29721_B.jpg",
+     "zoom": "in",
+     "credit": "H. Lavater, public domain",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 18,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 160,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 172,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.85
+    }
+   ]
+  },
+  {
+   "say": "For passengers, the result is a strange and wonderful ride. The train leaves Bergün, crosses the valley on a stone viaduct, and vanishes into the hillside. When it comes out, the same viaduct is now below. Then it crosses again, higher, and again. Looking out of the window, you can see several levels of the very same railway at once, stacked up the side of the valley like a staircase. Fields and pine forest give way to open alpine meadows, and the peaks close in. At last the train arrives at Preda, at one thousand seven hundred and eighty nine metres, the highest station on the line.",
+   "shots": [
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 178,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 258,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 274,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 445,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 472,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "Preda_seen_from_Albulabahn_2022_09_25_01.jpg",
+     "zoom": "in",
+     "credit": "Leonhard Lenz, CC0",
+     "w": 1
+    }
+   ],
+   "chapter": "Riding the loops"
+  },
+  {
+   "dur": 24,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 500,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 520,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 622,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "From Preda, there was only one way forward, under the mountain. The Albula Tunnel is five thousand eight hundred and sixty six metres long. At its highest point it sits at one thousand eight hundred and twenty metres above sea level, which makes it the second highest alpine tunnel in Switzerland.",
+   "shots": [
+    {
+     "photo": "Station_Preda_2008_NW.jpg",
+     "zoom": "in",
+     "credit": "Hans G. Oberlack, CC BY-SA 3.0",
+     "w": 1
+    },
+    {
+     "photo": "Preda___Albula_Tunnel__20132565908_.jpg",
+     "zoom": "out",
+     "credit": "Kecko, CC BY 2.0",
+     "w": 1
+    }
+   ],
+   "chapter": "The Albula Tunnel"
+  },
+  {
+   "say": "It almost broke the project. Water poured out of the rock in quantities no one had expected, and the difficulties drove the building contractor into bankruptcy. One thousand three hundred and sixteen people worked on the tunnel, and sixteen of them were killed in accidents. At three in the morning on the twenty ninth of May nineteen oh two, the two teams finally broke through to each other.",
+   "shots": [
+    {
+     "photo": "RhB___Albulatunnel_I__29636360506_.jpg",
+     "zoom": "in",
+     "credit": "Kecko, CC BY 2.0",
+     "w": 1
+    },
+    {
+     "photo": "RhB___Albulatunnel_I__29045372914_.jpg",
+     "zoom": "out",
+     "credit": "Kecko, CC BY 2.0",
+     "w": 1
+    },
+    {
+     "photo": "CH_NB_Photoglob_Wehrli_EAD_WEHR_14931_B.jpg",
+     "zoom": "in",
+     "credit": "Arthur Wehrli, 1908, public domain",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "On the first of July nineteen oh three, trains began running all the way from Thusis to Celerina in the Engadine. A year later, on the tenth of July nineteen oh four, the line reached St. Moritz. The Engadine was now joined to the rest of Switzerland by rail. In nineteen nineteen, the line was electrified, and the steam engines that it was designed for gave way to electric locomotives.",
+   "shots": [
+    {
+     "photo": "ETH_BIB_St__Moritz__Bahnhof_Hotels_aus_200_m_Inlandfl_ge_LBS_MH01_001506.jpg",
+     "zoom": "out",
+     "credit": "Walter Mittelholzer, 1919, public domain",
+     "w": 1
+    },
+    {
+     "photo": "Sankt_Moritz_Lake_Piz_Muragl.jpg",
+     "zoom": "pan",
+     "credit": "Isiwal, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 608,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    }
+   ],
+   "chapter": "Into the Engadine"
+  },
+  {
+   "dur": 14,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Mistail__aerial_video.webm",
+     "start": 86,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.8
+    }
+   ]
+  },
+  {
+   "say": "In nineteen thirty a new train began to use the Albula line. The Glacier Express runs between Zermatt and St. Moritz, two hundred and ninety one kilometres through the heart of the Alps. It takes nearly eight hours, and it has proudly been called the slowest express train in the world. Its highest point is the Oberalp Pass, at two thousand and thirty three metres. Panorama cars with windows curving up into the roof let passengers look straight up at the peaks, and on the way they cross the Landwasser Viaduct and ride the spirals of Bergün.",
+   "shots": [
+    {
+     "photo": "Glacier_Express_am_Oberalppass.jpg",
+     "zoom": "in",
+     "credit": "Bortz60, CC BY-SA 3.0",
+     "w": 1
+    },
+    {
+     "photo": "MGB_HGe_4_4_II_mit_Glacier_Express_kurz_vor_Oberalp_Passh_he.jpg",
+     "zoom": "out",
+     "credit": "Kabelleger / David Gubler, CC BY-SA 3.0",
+     "w": 1
+    },
+    {
+     "photo": "1__Klasse_Glacier_Express_Panoramia_Wagen__2014_.jpg",
+     "zoom": "pan",
+     "credit": "JoachimKohler-HB, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "Glacier_Express_in_der_Rheinschlucht__2012_.jpg",
+     "zoom": "in",
+     "credit": "JoachimKohler-HB, CC BY-SA 4.0",
+     "w": 1
+    }
+   ],
+   "chapter": "The Glacier and the Bernina"
+  },
+  {
+   "say": "From the Engadine, a second mountain railway carries on over the Bernina Pass to Tirano in Italy. The whole Bernina line opened on the fifth of July nineteen ten. Near Ospizio Bernina it reaches two thousand two hundred and fifty three metres, the highest railway crossing in Europe. Then it drops one thousand eight hundred and twenty four metres to Tirano, on gradients of up to seven per cent, with no rack at all. Near Brusio, it even turns a full circle on an open air spiral viaduct, just to lose height.",
+   "shots": [
+    {
+     "photo": "Berninabahn_zwischen_Lagalb_und_Ospizio_Bernina_im_Winter.jpg",
+     "zoom": "in",
+     "credit": "Kabelleger / David Gubler, public domain",
+     "w": 1
+    },
+    {
+     "photo": "RhB_ABe_8_12_Allegra_mit_Spurpflug_bei_Ospizio_Bernina.jpg",
+     "zoom": "out",
+     "credit": "Kabelleger / David Gubler, CC BY-SA 3.0",
+     "w": 1
+    },
+    {
+     "photo": "RhB_ABe_4_4_III_Am_See_Br_cke.jpg",
+     "zoom": "pan",
+     "credit": "Kabelleger / David Gubler, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "Morteratsch_Berninabahn_Montebello_curve_03.jpg",
+     "zoom": "in",
+     "credit": "Asurnipal, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "2012_08_19_16_44_22_Switzerland_Kanton_Graub_nden_Morteratsch.jpg",
+     "zoom": "out",
+     "credit": "Hansueli Krapf, CC BY-SA 3.0",
+     "w": 1
+    },
+    {
+     "photo": "Alp_Gr_m_station_2021.jpg",
+     "zoom": "in",
+     "credit": "Tiia Monto, CC BY-SA 3.0",
+     "w": 1
+    },
+    {
+     "photo": "RhB_ABe_4_4_III_Kreisviadukt_Brusio.jpg",
+     "zoom": "in",
+     "credit": "Kabelleger / David Gubler, CC BY 3.0",
+     "w": 1.3
+    }
+   ]
+  },
+  {
+   "dur": 16,
+   "gap": 0.0,
+   "shots": [
+    {
+     "photo": "RhB_ABe_4_4_III_Kreisviadukt_Brusio.jpg",
+     "zoom": "out",
+     "credit": "Kabelleger / David Gubler, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "photo": "Morteratsch_Berninabahn_Montebello_curve_03.jpg",
+     "zoom": "in",
+     "credit": "Asurnipal, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "On the seventh of July two thousand eight, UNESCO added the Albula and Bernina lines to its World Heritage list, together, as the Rhaetian Railway in the Albula and Bernina Landscapes. By UNESCO's count, the Albula line has forty two tunnels and covered galleries and one hundred and forty four viaducts and bridges. The Bernina line adds another thirteen tunnels and galleries and fifty two viaducts and bridges, along sixty one kilometres of track. UNESCO praised the wide variety of engineering used to beat difficult mountain terrain, and the way the railway blends into the alpine landscape. It was the railway itself that was listed, not just the scenery around it.",
+   "shots": [
+    {
+     "clip": "Landwasserviadukt__aerial_video.webm",
+     "start": 84,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.85
+    },
+    {
+     "photo": "RhB_Ge_4_4_III_UNESCO_Weltkulturerbe_auf_Landwasserviadukt.jpg",
+     "zoom": "in",
+     "credit": "Kabelleger / David Gubler, CC BY-SA 3.0",
+     "w": 1
+    },
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 300,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "2011_08_02_11_38_23_Switzerland_La_R_sa.jpg",
+     "zoom": "out",
+     "credit": "Hansueli Krapf, CC BY-SA 3.0",
+     "w": 1
+    }
+   ],
+   "chapter": "World Heritage"
+  },
+  {
+   "dur": 16,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Landwasserviadukt__aerial_video.webm",
+     "start": 46,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Landwasserviadukt__aerial_video.webm",
+     "start": 56,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "More than a hundred and twenty years after it opened, the Albula line still does the job it was built for. Local trains carry the people who live along the valleys. The Glacier Express and the Bernina Express carry visitors from all over the world. And every day, little red trains still curl through the spirals above Bergün and still disappear into the cliff at the end of the Landwasser Viaduct, just as they did in nineteen oh three.",
+   "shots": [
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 560,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Landwasserviadukt__aerial_video.webm",
+     "start": 12,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 455,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    }
+   ],
+   "chapter": "Still climbing"
+  },
+  {
+   "dur": 14,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Landwasserviadukt__aerial_video.webm",
+     "start": 18,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.85
+    }
+   ]
+  },
+  {
+   "say": "A railway built to a simple rule, never steeper than three and a half per cent, turned into one of the great journeys of the world.",
+   "shots": [
+    {
+     "clip": "Landwasserviadukt__aerial_video.webm",
+     "start": 74,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.85
+    }
+   ]
+  },
+  {
+   "say": "I'm World on Rails. If you enjoyed this, subscribe for a new railway story every week.",
+   "shots": [
+    {
+     "clip": "From_Preda_to_Berg_n_with_Rhaetian_Railway__aerial_video.webm",
+     "start": 626,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Landwasserviadukt__aerial_video.webm",
+     "start": 136,
+     "credit": "Capricorn4049, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.8
+    }
+   ]
+  }
+ ]
+}
