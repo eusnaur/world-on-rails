@@ -1,26 +1,23 @@
 name: Website
-# Publishes site/ (home page, privacy policy, terms) to GitHub Pages for free.
-# One-time: Settings > Pages > Source: GitHub Actions (needs the repository to be public on a free plan).
+# Copies site/ (home page, privacy policy, terms) to the gh-pages branch, which GitHub Pages serves
+# for free at https://eusnaur.github.io/world-on-rails/
 on:
   push:
     branches: [main]
-    paths: ["site/**", ".github/workflows/pages.yml"]
+    paths: ["site/**"]
   workflow_dispatch:
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 concurrency: pages
 jobs:
-  deploy:
+  publish:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with: {path: site}
-      - id: deploy
-        uses: actions/deploy-pages@v4
+      - name: Copy site/ to gh-pages
+        run: |
+          cp -r site /tmp/site && touch /tmp/site/.nojekyll
+          git fetch origin gh-pages && git checkout gh-pages
+          git rm -rq . && cp -r /tmp/site/. . && git add -A
+          git config user.name "post-bot"; git config user.email "post-bot@users.noreply.github.com"
+          git diff --cached --quiet || { git commit -qm "Website update" && git push origin gh-pages; }

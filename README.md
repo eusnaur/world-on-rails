@@ -56,5 +56,5 @@ clarity pass and sharpening. Photos get the same treatment.
 ## Home page and privacy policy
 
 `site/` is a free static site (home, privacy policy, terms) for the Google sign-in's branding page.
-The Website workflow publishes it to GitHub Pages at https://eusnaur.github.io/world-on-rails/ once
-Settings > Pages > Source is set to GitHub Actions (free for public repositories).
+It is live on GitHub Pages at https://eusnaur.github.io/world-on-rails/ (served from the gh-pages branch;
+the Website workflow copies site/ there whenever it changes).
