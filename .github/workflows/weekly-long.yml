@@ -1,12 +1,13 @@
-name: Weekly long video
-# Every Saturday at 16:00 UTC (8 AM Pacific) this renders the next folder in episodes-long/
-# in 4K from free Wikimedia Commons footage (6 parallel parts) and posts it to World on Rails.
+name: Long videos
+# Every Tuesday and Sunday at 11:00 UTC this renders the next folder in episodes-long/ in 4K from
+# free Wikimedia Commons footage (6 parallel parts) and uploads it to World on Rails, scheduled to go
+# public at 15:00 UTC (10 AM New York, 7 AM Los Angeles, 3 PM London; long_slots_utc in config.json).
 # The schedule does nothing until the repository variable POSTING_ENABLED is true.
-# Run it by hand (Actions > Weekly long video > Run workflow): "dry-run" renders and checks the
+# Run it by hand (Actions > Long videos > Run workflow): "dry-run" renders and checks the
 # YouTube sign-in without posting; "publish" posts the chosen episode now.
 on:
   schedule:
-    - cron: "0 16 * * 6"
+    - cron: "0 11 * * 0,2"
   workflow_dispatch:
     inputs:
       mode:
@@ -91,6 +92,7 @@ jobs:
     timeout-minutes: 120
     env:
       PUBLISH: ${{ github.event_name == 'schedule' || inputs.mode == 'publish' }}
+      SCHEDULED: ${{ github.event_name == 'schedule' }}
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}

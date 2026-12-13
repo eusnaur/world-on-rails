@@ -13,6 +13,7 @@ import numpy as np, cairo
 from PIL import Image, ImageDraw, ImageFilter, ImageEnhance
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import render_rail as R
+import look as L
 
 W, H, FPS, SR = 1080, 1920, 30, 48000
 # SCALE=2 renders 4K (2160x3840). Layout stays in 1080x1920 units; cairo and the
@@ -269,7 +270,7 @@ def clip_frame(P, t):
 def sc_clip(c, lt, dur, P):
     surf = clip_frame(P, lt + 0.35)
     c.save(); c.scale(1 / S, 1 / S); c.set_source_surface(surf, 0, 0); c.paint(); c.restore()
-    for y0, y1, a0, a1 in ((0, 520, 0.85, 0.0), (1380, H, 0.0, 0.9)):
+    for y0, y1, a0, a1 in ((0, 360, 0.55, 0.0), (1460, H, 0.0, 0.72)):   # light shade only behind the text
         g = cairo.LinearGradient(0, y0, 0, y1); g.add_color_stop_rgba(0, 0.03, 0.05, 0.09, a0); g.add_color_stop_rgba(1, 0.03, 0.05, 0.09, a1)
         c.set_source(g); c.rectangle(0, y0, W, y1 - y0); c.fill()
     ov = P.get("overlay")
@@ -484,7 +485,7 @@ def render(ep_dir, preview=False, audio_only=False):
     keep = []
     for sc in E["scenes"]:
         if sc.get("img"):
-            im = Image.open(os.path.join(ep_dir, "img", sc["img"])).convert("RGB")
+            im = L.photo(Image.open(os.path.join(ep_dir, "img", sc["img"])))
             s1, b1 = pil_to_surface(im); s2, b2 = pil_to_surface(R.make_bg(im)); keep += [b1, b2]
             sc["surf"], sc["bgsurf"] = s1, s2
     starts = [s - (0.35 if i == 0 else 0.14) for i, (s, _) in enumerate(segs)]
@@ -494,7 +495,10 @@ def render(ep_dir, preview=False, audio_only=False):
             fd = os.path.join(tmp, f"clip{k}"); os.makedirs(fd, exist_ok=True)
             need = ends0[k] - starts[k] + 1.2
             cx = sc.get("cx", 0.5)
-            vf = (f"fps={FPS},scale=-2:{H * S}:flags=lanczos,crop={W * S}:{H * S}:(iw-{W * S})*{cx}:0," + sc.get("vf", "eq=saturation=1.08:contrast=1.04"))
+            src = os.path.join(ep_dir, "clips", sc["clip"])
+            norm = L.clip_filter(src, float(sc.get("start", 0)), need)      # lift hazy or dark footage
+            vf = (f"fps={FPS},scale=-2:{H * S}:flags=lanczos,crop={W * S}:{H * S}:(iw-{W * S})*{cx}:0,"
+                  + sc.get("vf", norm + L.GRADE + ",unsharp=13:11:0.4:3:3:0,unsharp=5:5:0.6:5:5:0"))
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(sc.get("start", 0)), "-t", f"{need:.2f}",
                             "-i", os.path.join(ep_dir, "clips", sc["clip"]), "-vf", vf, "-q:v", "3", os.path.join(fd, "%05d.jpg")], check=True)
             sc["frames"] = fd; sc["nframes"] = len(os.listdir(fd))

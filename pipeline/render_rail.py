@@ -158,7 +158,7 @@ def make_bg(img):
     b = img.copy()
     box = cover_crop(b, W / H, 0.5, 0.5, 1.0)
     b = b.resize((W, H), Image.BILINEAR, box=box).filter(ImageFilter.GaussianBlur(40))
-    return ImageEnhance.Brightness(b).enhance(0.45)
+    return ImageEnhance.Brightness(b).enhance(0.62)
 
 
 def wrap(d, text, f, maxw):

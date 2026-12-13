@@ -7,6 +7,9 @@
 Secrets (GitHub > Settings > Secrets and variables > Actions):
   YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 Fixed settings come from config.json: public, not made for kids, AI disclosure on.
+When SCHEDULED=true (the cron runs), the video is uploaded private and YouTube makes it public at the
+next posting slot in config.json (short_slot_utc / long_slots_utc), so it goes live at the chosen time
+however long the render took. A run that finishes up to 12 hours after its slot posts straight away.
 """
 import datetime, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 
@@ -51,6 +54,28 @@ def read(p, default=""):
     return open(p, encoding="utf-8").read().strip() if os.path.exists(p) else default
 
 
+DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+
+
+def publish_at(is_long, now=None):
+    """ISO time YouTube should publish at, or None to publish now."""
+    if os.environ.get("SCHEDULED", "").lower() != "true": return None
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    slots = CFG.get("long_slots_utc", []) if is_long else ["* " + CFG.get("short_slot_utc", "")]
+    cands = []
+    for s in slots:
+        try: day, hm = s.split(); h, m = map(int, hm.split(":"))
+        except ValueError: continue
+        for k in range(-8, 9):
+            d = (now + datetime.timedelta(days=k)).replace(hour=h, minute=m, second=0, microsecond=0)
+            if day == "*" or DAYS[d.weekday()] == day: cands.append(d)
+    if not cands: return None
+    past = [d for d in cands if d <= now]
+    if past and now - max(past) < datetime.timedelta(hours=12): return None      # just missed it: post now
+    fut = [d for d in cands if d > now + datetime.timedelta(minutes=15)]
+    return min(fut).strftime("%Y-%m-%dT%H:%M:%SZ") if fut else None
+
+
 def upload(tok, ep, video):
     ej = next((os.path.join(ep, n) for n in ("episode.json", "long.json") if os.path.exists(os.path.join(ep, n))), None)
     E = json.load(open(ej, encoding="utf-8")) if ej else {}
@@ -65,6 +90,10 @@ def upload(tok, ep, video):
         "status": {"privacyStatus": CFG.get("privacy", "public"), "selfDeclaredMadeForKids": bool(CFG.get("made_for_kids", False)),
                    "containsSyntheticMedia": bool(CFG.get("ai_disclosure", True)), "embeddable": True, "license": "youtube"},
     }
+    when = publish_at(os.path.basename(ej or "") == "long.json")
+    if when:
+        meta["status"]["privacyStatus"] = "private"; meta["status"]["publishAt"] = when
+        print("scheduled to go public at", when, "UTC")
     size = os.path.getsize(video)
     notify = "true" if CFG.get("notify_subscribers", True) else "false"
     resp, _ = req("POST", f"{API}/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status&notifySubscribers={notify}", tok,
@@ -95,7 +124,7 @@ def upload(tok, ep, video):
             print(f"  {min(pos, size) / 1e6:.0f} of {size / 1e6:.0f} MB", flush=True)
     vid = j["id"]; print("uploaded:", f"https://youtu.be/{vid}")
     st = j.get("status", {})
-    print("privacy", st.get("privacyStatus"), "| made for kids", st.get("selfDeclaredMadeForKids"),
+    print("privacy", st.get("privacyStatus"), "| goes public", st.get("publishAt", "now"), "| made for kids", st.get("selfDeclaredMadeForKids"),
           "| AI disclosure", st.get("containsSyntheticMedia"))
     return vid
 
@@ -136,4 +165,4 @@ if __name__ == "__main__":
         record(ep, vid)
         thumbnail(tok, ep, vid)
         if os.environ.get("GITHUB_STEP_SUMMARY"):
-            open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(f"Posted https://youtu.be/{vid}\n")
+            open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(f"Uploaded https://youtu.be/{vid}\n")

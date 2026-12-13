@@ -18,11 +18,14 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pipeline"))
+import look as L                                       # shared bright, punchy house look
 W, H, FPS, SR = 3840, 2160, 30, 48000
 SCALE = float(os.environ.get("LONG_SCALE", "1"))      # 0.5 = 1080p test render
 OW, OH = int(W * SCALE) // 2 * 2, int(H * SCALE) // 2 * 2
 FD = "/usr/share/fonts/opentype/inter/"
-GRADE = "eq=contrast=1.10:saturation=1.22:gamma=0.97,curves=m='0/0 0.18/0.14 0.5/0.5 0.82/0.87 1/1'"
+GRADE = L.GRADE
+CLARITY = "unsharp=13:11:0.4:3:3:0"                   # local contrast, cuts through haze
 CRF = os.environ.get("LONG_CRF", "17"); PRESET = os.environ.get("LONG_PRESET", "faster")
 
 
@@ -67,15 +70,18 @@ def render_shot(ep, sh, dur, out, tmp, idx, fade_in=False, fade_out=False):
     if sh.get("clip"):
         src = os.path.join(ep, "clips", sh["clip"]); sw, shh, sd = probe(src)
         up = shh < 2000                                   # upscaled source: sharpen harder
-        sharp = "unsharp=7:7:1.1:5:5:0.0" if up else "unsharp=5:5:0.55:5:5:0.0"
+        sharp = CLARITY + "," + ("unsharp=7:7:1.1:5:5:0.0" if up else "unsharp=5:5:0.6:5:5:0.0")
         st = float(sh.get("start", 0))
         speed = float(sh.get("speed", 1.0))
         if st + dur * speed > sd: st = max(0.0, sd - dur * speed - 0.05)
         vf = (f"setpts=PTS/{speed},fps={FPS},scale={OW}:{OH}:force_original_aspect_ratio=increase:flags=lanczos,"
-              f"crop={OW}:{OH}:(iw-{OW})*{sh.get('cx', 0.5)}:(ih-{OH})*{sh.get('cy', 0.5)},{GRADE},{sharp}")
+              f"crop={OW}:{OH}:(iw-{OW})*{sh.get('cx', 0.5)}:(ih-{OH})*{sh.get('cy', 0.5)},"
+              f"{L.clip_filter(src, st, dur * speed)}{GRADE},{sharp}")
         inp = ["-ss", f"{st:.2f}", "-t", f"{dur * speed + 0.2:.2f}", "-i", src]
     else:
         src = os.path.join(ep, "img", sh["photo"]); im = Image.open(src).convert("RGB")
+        if im.mode == "RGB" and not sh.get("bw"):
+            im = L.photo(im)                                # normalise levels, grade and sharpen the still
         big = os.path.join(tmp, f"big{idx}.png")
         # cover-crop to 16:9 at 1.25x output size, then a slow push in / pull out / pan via crop
         r = W / H; iw, ih = im.size
@@ -92,7 +98,7 @@ def render_shot(ep, sh, dur, out, tmp, idx, fade_in=False, fade_out=False):
             fz = f"({a}+({b}-{a})*min(1,t/{D:.2f}))"
             vf = (f"scale=w='trunc({OW}*{fz}/2)*2':h='trunc({OH}*{fz}/2)*2':eval=frame:flags=lanczos,"
                   f"crop={OW}:{OH},")
-        vf += f"{GRADE},unsharp=5:5:0.6:5:5:0.0"
+        vf += f"{CLARITY},unsharp=5:5:0.4:5:5:0.0"     # photo already graded by look.photo
         inp = ["-loop", "1", "-framerate", str(FPS), "-t", f"{dur + 0.2:.2f}", "-i", big]
     vf += ",format=yuv420p"
     fc = f"[0:v]{vf}[b];[1:v]format=rgba[o];[b][o]overlay=0:0:format=auto"
