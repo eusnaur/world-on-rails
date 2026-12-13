@@ -1,4 +1,4 @@
 {"source": {"clip": "Landwasserviadukt, aerial video.webm", "t": 73},
  "lines": [["WHY DOES IT", "white"], ["DRIVE INTO", "white"], ["A CLIFF?", "yellow"]],
- "text_box": [0.04, 0.05, 0.5, 0.5], "align": "left",
- "circle": [0.62, 0.3, 0.12], "arrow": [[0.44, 0.38], [0.53, 0.33]], "badge": "4K"}
+ "text_box": [0.56, 0.45, 0.41, 0.44], "align": "right",
+ "circle": [0.6, 0.285, 0.115], "arrow": [[0.8, 0.42], [0.68, 0.33]], "badge": "4K"}
