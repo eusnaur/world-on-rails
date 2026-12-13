@@ -1,0 +1,20 @@
+{
+ "flag": "CH",
+ "title": "Swiss Landwasser Viaduct",
+ "headline": "65 M HIGH",
+ "claims": [
+  "Into a Cliff!",
+  "Every Single Day!"
+ ],
+ "question": "Why Does It Drive {Into the Rock}?",
+ "source": {
+  "clip": "Landwasserviadukt, aerial video.webm",
+  "t": 124
+ },
+ "crop": [
+  0.5,
+  0.5,
+  1.0
+ ],
+ "seconds": 1.0
+}

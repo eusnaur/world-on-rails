@@ -1,0 +1,20 @@
+{
+ "flag": "DE",
+ "title": "Germany's Hanging Train",
+ "headline": "120+ YEARS",
+ "claims": [
+  "Upside Down!",
+  "12 m Over a River!"
+ ],
+ "question": "Why Did {an Elephant} Jump Out?",
+ "source": {
+  "clip": "Wuppertal - Kaiserstraße+Schwebebahn 03 (1) ies.webm",
+  "t": 62
+ },
+ "crop": [
+  0.5,
+  0.5,
+  1.0
+ ],
+ "seconds": 1.0
+}

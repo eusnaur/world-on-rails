@@ -1,0 +1,20 @@
+{
+ "flag": "JP",
+ "title": "Japan's Bullet Train",
+ "headline": "60+ YEARS",
+ "claims": [
+  "0 Crash Deaths!",
+  "Billions of Riders!"
+ ],
+ "question": "What's the Secret Behind {This Record}?",
+ "source": {
+  "clip": "Shinkansen N700 Series Bullet Train Tokyo Station by Don Ramey Logan.webm",
+  "t": 8
+ },
+ "crop": [
+  0.4,
+  0.5,
+  1.0
+ ],
+ "seconds": 1.0
+}

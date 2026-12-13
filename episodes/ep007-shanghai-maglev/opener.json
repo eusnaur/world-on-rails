@@ -1,0 +1,19 @@
+{
+ "flag": "CN",
+ "title": "China's Shanghai Maglev",
+ "headline": "431 KM/H",
+ "claims": [
+  "No Wheels!",
+  "Floats on Magnets!"
+ ],
+ "question": "How Does a Train {Float}?",
+ "source": {
+  "photo": "Shanghai Maglev 2.jpg"
+ },
+ "crop": [
+  0.5,
+  0.5,
+  1.0
+ ],
+ "seconds": 1.0
+}

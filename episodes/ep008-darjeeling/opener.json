@@ -1,0 +1,20 @@
+{
+ "flag": "IN",
+ "title": "India's Toy Train",
+ "headline": "2 FEET WIDE",
+ "claims": [
+  "Climbs the Himalayas!",
+  "Since 1881!"
+ ],
+ "question": "How Does It Climb {2,000 Metres}?",
+ "source": {
+  "clip": "Darjeeling toy train.webm",
+  "t": 5
+ },
+ "crop": [
+  0.5,
+  0.5,
+  1.0
+ ],
+ "seconds": 1.0
+}

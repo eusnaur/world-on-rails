@@ -1,0 +1,20 @@
+{
+ "flag": "GB-SCT",
+ "title": "Scotland's Glenfinnan Viaduct",
+ "headline": "21 ARCHES",
+ "claims": [
+  "No Steel Inside!",
+  "Harry Potter's Bridge!"
+ ],
+ "question": "Is There {a Horse Buried} Inside?",
+ "source": {
+  "clip": "Aerial views of the Jacobite Steam Train crossing the Glenfinnan Viaduct, Glenfinnan, Lochaber Highland, United Kingdom.webm",
+  "t": 20
+ },
+ "crop": [
+  0.5,
+  0.5,
+  1.0
+ ],
+ "seconds": 1.0
+}

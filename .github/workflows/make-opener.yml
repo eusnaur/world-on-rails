@@ -1,0 +1,39 @@
+name: Short openers (preview)
+# Renders the opener card of each Short (episodes/*/opener.json) and saves previews on the research
+# branch (review/opener-<id>.jpg and the source frame with a grid, review/opener-<id>-raw.jpg). Never posts.
+on:
+  workflow_dispatch:
+    inputs:
+      episodes:
+        description: "Episode folders, space separated (empty = every episode with opener.json)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency: make-opener
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg && python3 -m pip install -q pillow numpy
+      - name: Render the cards
+        run: |
+          list="${{ inputs.episodes }}"
+          [ -z "$list" ] && list=$(for d in episodes/*/; do [ -f "$d/opener.json" ] && basename "$d"; done)
+          mkdir -p /tmp/out
+          for id in $list; do
+            python3 tools/short_opener.py "episodes/$id" --card --raw
+            cp "episodes/$id/opener.png" "/tmp/out/opener-$id.png"; cp "episodes/$id/opener_raw.jpg" "/tmp/out/opener-$id-raw.jpg"
+          done
+      - name: Save previews on the research branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch -q origin research && git worktree add -q /tmp/rv origin/research
+          cd /tmp/rv && mkdir -p review
+          for f in /tmp/out/*.png; do python3 -c "import sys;from PIL import Image;Image.open(sys.argv[1]).convert('RGB').save(sys.argv[2],quality=88)" "$f" "review/$(basename "${f%.png}").jpg"; done
+          cp /tmp/out/*-raw.jpg review/
+          git add review && git commit -q -m "Opener previews [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q origin research && git push -q origin HEAD:research && break; sleep 5; done

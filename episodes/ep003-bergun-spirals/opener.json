@@ -1,0 +1,20 @@
+{
+ "flag": "CH",
+ "title": "Swiss Albula Line",
+ "headline": "3 SPIRALS",
+ "claims": [
+  "Inside a Mountain!",
+  "Since 1903!"
+ ],
+ "question": "How Does a Train {Climb in Circles}?",
+ "source": {
+  "clip": "From Preda to Bergün with Rhaetian Railway, aerial video.webm",
+  "t": 162
+ },
+ "crop": [
+  0.5,
+  0.5,
+  1.0
+ ],
+ "seconds": 1.0
+}
