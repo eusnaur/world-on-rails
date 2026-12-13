@@ -9,8 +9,10 @@ EP/opener.json:
    "headline": "60 YEARS",
    "claims": ["0 Crash Deaths!", "Billions of Riders!"],        # red brush (white text), yellow brush (black text)
    "question": "What's the Secret Behind {This Record}?",       # {} = red
-   "source": {"clip": "Commons file.webm", "t": 7} or {"photo": "Commons file.jpg"},
-   "crop": [cx, cy, zoom],                          # relative centre and zoom of the 9:16 crop
+   "source": {"clip": "Commons file.webm", "t": 7} or {"photo": "Commons file.jpg"} or {"local": "img/x.png"},
+   "crop": [cx, cy, zoom],                          # relative centre and zoom of the crop
+   "band": true,                                    # default for landscape sources: the picture fills the lower 70%
+   "box_y": 0.775,                                  # top of the question box
    "arrow": [[x0, y0], [x1, y1]],                   # relative: from (near the claims) to the train
    "seconds": 1.0}
 
@@ -181,9 +183,28 @@ def question(q, maxw, maxh):
     return font(s), rows
 
 
+def cover_to(im, w, h, cx=0.5, cy=0.5, zoom=1.0):
+    ar = w / h; iw, ih = im.size
+    ch = ih / zoom; cw = ch * ar
+    if cw > iw / zoom: cw = iw / zoom; ch = cw / ar
+    x = min(max(cx * iw - cw / 2, 0), iw - cw); y = min(max(cy * ih - ch / 2, 0), ih - ch)
+    return im.crop((int(x), int(y), int(x + cw), int(y + ch))).resize((w, h), Image.LANCZOS)
+
+
 def card(spec, hero):
     from PIL import ImageEnhance
-    im = cover(hero, *spec.get("crop", [0.5, 0.5, 1.0]))
+    crop = spec.get("crop", [0.5, 0.5, 1.0])
+    if spec.get("band", hero.width > hero.height):
+        # landscape source: show it big in a band below the headline (more of the frame, train clear of the text),
+        # with a blurred copy of the same picture behind the text at the top
+        top = int(spec.get("band_top", 0.30) * H)
+        bg = cover(hero, crop[0], crop[1], 1.0).filter(ImageFilter.GaussianBlur(28))
+        band = cover_to(hero, W, H - top, *crop)
+        m = Image.new("L", band.size, 255); md = ImageDraw.Draw(m)
+        for y in range(140): md.line([(0, y), (W, y)], fill=int(255 * y / 140))
+        bg.paste(band, (0, top), m); im = bg
+    else:
+        im = cover(hero, *crop)
     im = ImageEnhance.Color(im).enhance(1.4); im = ImageEnhance.Contrast(im).enhance(1.12); im = ImageEnhance.Brightness(im).enhance(1.06)
     im = im.filter(ImageFilter.UnsharpMask(radius=2.4, percent=130, threshold=2)).convert("RGBA")
     # darken the top for the text, a touch at the bottom
@@ -256,7 +277,7 @@ def card(spec, hero):
             if end: red = False
         yy += lh
     box = box.rotate(3, expand=True, resample=Image.BICUBIC)
-    bx, by = 20, int(spec.get("box_y", 0.715) * H)
+    bx, by = 20, int(spec.get("box_y", 0.775) * H)
     paste_shadowed(im, box, (bx, by), blur=12, off=(8, 12), alpha=190)
     fq = font(300)
     qx, qy = W - 205, by - 130
@@ -267,7 +288,8 @@ def card(spec, hero):
 def main():
     ep = sys.argv[1]; spec = json.load(open(os.path.join(ep, "opener.json"), encoding="utf-8"))
     from make_thumb import get_source
-    hero = get_source(spec["source"])
+    src = spec["source"]
+    hero = Image.open(os.path.join(ep, src["local"])).convert("RGB") if "local" in src else get_source(src)
     if "--raw" in sys.argv:   # the whole source frame with a 10% grid, for placing the crop and the arrow
         r = hero.copy(); r.thumbnail((1600, 1600)); d = ImageDraw.Draw(r)
         for k in range(1, 10):

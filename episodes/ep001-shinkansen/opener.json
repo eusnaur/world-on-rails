@@ -8,13 +8,22 @@
  ],
  "question": "What's the Secret Behind {This Record}?",
  "source": {
-  "clip": "Shinkansen N700 Series Bullet Train Tokyo Station by Don Ramey Logan.webm",
-  "t": 8
+  "local": "img/01_n700s.png"
  },
  "crop": [
-  0.4,
-  0.5,
-  1.0
+  0.3,
+  0.62,
+  1.25
  ],
- "seconds": 1.0
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.8,
+   0.44
+  ],
+  [
+   0.42,
+   0.6
+  ]
+ ]
 }

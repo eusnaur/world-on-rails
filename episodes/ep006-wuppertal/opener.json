@@ -9,12 +9,22 @@
  "question": "Why Did {an Elephant} Jump Out?",
  "source": {
   "clip": "Wuppertal - Kaiserstraße+Schwebebahn 03 (1) ies.webm",
-  "t": 62
+  "t": 66
  },
  "crop": [
-  0.5,
+  0.35,
   0.5,
   1.0
  ],
- "seconds": 1.0
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.85,
+   0.42
+  ],
+  [
+   0.53,
+   0.49
+  ]
+ ]
 }

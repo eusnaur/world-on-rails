@@ -9,12 +9,23 @@
  "question": "Is There {a Horse Buried} Inside?",
  "source": {
   "clip": "Aerial views of the Jacobite Steam Train crossing the Glenfinnan Viaduct, Glenfinnan, Lochaber Highland, United Kingdom.webm",
-  "t": 20
+  "t": 45
  },
  "crop": [
-  0.5,
+  0.55,
   0.5,
   1.0
  ],
- "seconds": 1.0
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.25,
+   0.45
+  ],
+  [
+   0.8,
+   0.69
+  ]
+ ],
+ "bend": 0.35
 }

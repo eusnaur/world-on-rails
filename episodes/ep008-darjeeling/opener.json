@@ -9,12 +9,22 @@
  "question": "How Does It Climb {2,000 Metres}?",
  "source": {
   "clip": "Darjeeling toy train.webm",
-  "t": 5
+  "t": 14
  },
  "crop": [
-  0.5,
+  0.38,
   0.5,
   1.0
  ],
- "seconds": 1.0
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.82,
+   0.44
+  ],
+  [
+   0.42,
+   0.6
+  ]
+ ]
 }
