@@ -18,3 +18,9 @@ jobs:
       - run: |
           set -o pipefail
           python3 tools/publish_youtube.py --check 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Is the schedule switched on?
+        env:
+          POSTING: ${{ vars.POSTING_ENABLED }}
+        run: |
+          if [ "$POSTING" = "true" ]; then msg="Schedule ON: POSTING_ENABLED is true"; else msg="Schedule OFF: POSTING_ENABLED is '$POSTING'"; fi
+          echo "$msg" | tee -a "$GITHUB_STEP_SUMMARY"
