@@ -16,3 +16,6 @@ Kalka Shimla railway|12
 Nilgiri mountain railway|12
 Flam railway|12
 Semmering railway|12
+青藏铁路|36
+Lhasa railway|12
+Tibet train|12
