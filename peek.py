@@ -18,11 +18,11 @@ for line in open("request/peek.txt", encoding="utf-8"):
     if not line or line.startswith("#"): continue
     name, _, step = line.partition("|"); step = float(step or 10)
     base = re.sub(r"[^A-Za-z0-9]", "_", os.path.splitext(name)[0])[:60]
+    if not name.isascii(): base = base[:40] + "_" + __import__("hashlib").md5(name.encode()).hexdigest()[:8]
     if os.path.exists(f"out/peek/{base}_01.jpg"): continue
     j = get(API + urllib.parse.urlencode(dict(action="query", prop="imageinfo", iiprop="url", titles="File:" + name, format="json", formatversion="2")))
     url = j["query"]["pages"][0]["imageinfo"][0]["url"]
     raw = "/tmp/peek_src"; open(raw, "wb").write(get(url, binary=True)); time.sleep(1)
-    base = re.sub(r"[^A-Za-z0-9]", "_", os.path.splitext(name)[0])[:60]
     vf = (f"fps=1/{step},scale=384:-2,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:"
           f"text='%{{pts\\:hms}}':x=6:y=6:fontsize=20:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=6x6")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-vf", vf, "-q:v", "4", f"out/peek/{base}_%02d.jpg"], check=True)
