@@ -15,4 +15,6 @@ jobs:
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tools/publish_youtube.py --check | tee -a "$GITHUB_STEP_SUMMARY"
+      - run: |
+          set -o pipefail
+          python3 tools/publish_youtube.py --check 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
