@@ -79,6 +79,18 @@ jobs:
           f=$(ls episodes/${{ steps.pick.outputs.id }}/video*.mp4 | head -1)
           echo "VIDEO=$f" >> "$GITHUB_ENV"
           ffprobe -v error -show_entries stream=width,height,codec_name -show_entries format=duration,size -of compact "$f"
+      - name: Add the opener card (1 s, from opener.json)
+        if: steps.pick.outputs.id != ''
+        run: |
+          ep="episodes/${{ steps.pick.outputs.id }}"
+          if [ -f "$ep/opener.json" ]; then
+            if out=$(python3 tools/short_opener.py "$ep" "$VIDEO" | tail -1) && [ -s "$out" ]; then
+              echo "VIDEO=$out" >> "$GITHUB_ENV"
+              ffprobe -v error -show_entries format=duration -of compact "$out"
+            else
+              echo "::warning::opener card failed; posting the Short without it"
+            fi
+          fi
       - name: Frame sheet for review (dry runs only, saved on the research branch)
         if: steps.pick.outputs.id != '' && env.PUBLISH != 'true'
         run: |
@@ -97,6 +109,7 @@ jobs:
           path: |
             ${{ env.VIDEO }}
             episodes/${{ steps.pick.outputs.id }}/thumbnail.png
+            episodes/${{ steps.pick.outputs.id }}/thumbnail.jpg
           retention-days: 7
       - name: Post to YouTube
         if: steps.pick.outputs.id != '' && env.PUBLISH == 'true'
