@@ -1,0 +1,118 @@
+{
+ "tag": "GIANTS OF STEAM #1",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "Heavier than a jumbo jet",
+   "say": "This steam locomotive weighs more than a Boeing seven forty seven.",
+   "cap": "This steam locomotive weighs more than a Boeing 747.",
+   "kind": "clip",
+   "clip": "UP_4014_Big_Boy_Hermosa_Tunnel_WY_4_May_2019.mp4",
+   "start": 2,
+   "credit": "cozephyr, CC BY 3.0",
+   "cx": 0.62
+  },
+  {
+   "img": "bigboy_cajon.jpg",
+   "credit": "Fan Railer, CC BY-SA 4.0",
+   "head": "Big Boy 4014",
+   "kind": "photo",
+   "kb": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.48,
+     1.18
+    ]
+   ],
+   "say": "Meet Big Boy, number forty fourteen. Built in nineteen forty one, it is one of the largest steam locomotives ever made.",
+   "cap": "Meet Big Boy, number 4014. Built in 1941, it is one of the largest steam locomotives ever made."
+  },
+  {
+   "img": "bigboy_side.jpg",
+   "credit": "Fan Railer, CC BY-SA 4.0",
+   "head": "16 driving wheels",
+   "kind": "photo",
+   "kb": [
+    [
+     0.35,
+     0.5,
+     1.25
+    ],
+    [
+     0.65,
+     0.5,
+     1.25
+    ]
+   ],
+   "say": "It has sixteen driving wheels, and with its tender it is more than forty metres long.",
+   "cap": "It has 16 driving wheels, and with its tender it is more than 40 metres long."
+  },
+  {
+   "head": "Built for mountains",
+   "say": "Union Pacific built twenty five of them, to drag heavy freight over the Wasatch mountains in Utah without extra engines to help.",
+   "cap": "Union Pacific built 25 of them, to drag heavy freight over the Wasatch mountains in Utah without extra engines to help.",
+   "kind": "clip",
+   "clip": "UP_4014_Echo_Canyon_Utah.mp4",
+   "start": 6,
+   "credit": "cozephyr, CC BY 3.0",
+   "cx": 0.45
+  },
+  {
+   "img": "bigboy_2014.jpg",
+   "credit": "Raymond Shobe, CC BY-SA 2.0",
+   "head": "Retired in 1959",
+   "kind": "photo",
+   "kb": [
+    [
+     0.4,
+     0.5,
+     1.15
+    ],
+    [
+     0.6,
+     0.5,
+     1.15
+    ]
+   ],
+   "say": "It was retired in nineteen fifty nine, and spent more than fifty years on display in California. Then Union Pacific bought it back.",
+   "cap": "It was retired in 1959, and spent more than 50 years on display in California. Then Union Pacific bought it back."
+  },
+  {
+   "img": "bigboy_steam.jpg",
+   "credit": "Daniel Lu, CC BY-SA 4.0",
+   "head": "Back from the dead",
+   "kind": "photo",
+   "kb": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.48,
+     1.18
+    ]
+   ],
+   "say": "Rebuilt to burn oil, it steamed again in May twenty nineteen. Today it is the largest working steam locomotive in the world.",
+   "cap": "Rebuilt to burn oil, it steamed again in May 2019. Today it is the largest working steam locomotive in the world."
+  },
+  {
+   "head": "Would you ride behind it?",
+   "say": "Would you ride behind it? Follow for a new train story every day.",
+   "cap": "Would you ride behind it? Follow for a new train story every day.",
+   "kind": "clip",
+   "clip": "UP_4014_Big_Boy_Hermosa_Tunnel_WY_4_May_2019.mp4",
+   "start": 7,
+   "credit": "cozephyr, CC BY 3.0",
+   "cx": 0.4
+  }
+ ]
+}

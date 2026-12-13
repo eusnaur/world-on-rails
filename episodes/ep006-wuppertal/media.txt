@@ -1,0 +1,7 @@
+# Real footage and photos fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+# photo | Commons file name | local name
+clip|Wuppertal - Kaiserstraße+Schwebebahn 03 (1) ies.webm|0|75
+clip|Wuppertal - Vohwinkeler Straße+Schwebebahn 01 (1) ies.webm|0|93
+photo|Wuppertal Schwebebahn May 2010.jpg|wuppertal_river.jpg
+photo|Wuppertal Schwebebahn Generation 15.jpg|wuppertal_gen15.jpg

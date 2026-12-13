@@ -1,0 +1,98 @@
+{
+ "tag": "FAMOUS BRIDGES #1",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "The bridge from the films",
+   "say": "This steam train is crossing one of the most famous railway bridges in the world. You have probably seen it at the movies.",
+   "cap": "This steam train is crossing one of the most famous railway bridges in the world. You have probably seen it at the movies.",
+   "kind": "clip",
+   "clip": "Aerial_views_of_the_Jacobite_Steam_Train_crossing_the_Glenfinnan_Viaduct__Glenfinnan__Lochaber_Highland__United_Kingdom.mp4",
+   "start": 15,
+   "credit": "Mohammad Usaid Abbasi, CC BY 3.0",
+   "cx": 0.55
+  },
+  {
+   "head": "Glenfinnan Viaduct",
+   "say": "This is the Glenfinnan Viaduct in the Scottish Highlands. Twenty one arches, thirty metres high, built between eighteen ninety seven and nineteen oh one.",
+   "cap": "This is the Glenfinnan Viaduct in the Scottish Highlands. 21 arches, 30 metres high, built between 1897 and 1901.",
+   "kind": "clip",
+   "clip": "Aerial_views_of_the_Jacobite_Steam_Train_crossing_the_Glenfinnan_Viaduct__Glenfinnan__Lochaber_Highland__United_Kingdom.mp4",
+   "start": 30,
+   "credit": "Mohammad Usaid Abbasi, CC BY 3.0",
+   "cx": 0.4
+  },
+  {
+   "img": "glenfinnan_arches.jpg",
+   "credit": "Jim Smillie, CC BY-SA 2.0",
+   "head": "No steel inside",
+   "kind": "photo",
+   "kb": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.48,
+     1.18
+    ]
+   ],
+   "say": "It is made of mass concrete, with no steel reinforcement at all, a bold choice at the time.",
+   "cap": "It is made of mass concrete, with no steel reinforcement at all, a bold choice at the time."
+  },
+  {
+   "head": "A horse inside?",
+   "say": "For decades, people said a horse and cart fell into one of its piers during construction, and was sealed inside forever.",
+   "cap": "For decades, people said a horse and cart fell into one of its piers during construction, and was sealed inside forever.",
+   "kind": "clip",
+   "clip": "Aerial_views_of_the_Jacobite_Steam_Train_crossing_the_Glenfinnan_Viaduct__Glenfinnan__Lochaber_Highland__United_Kingdom.mp4",
+   "start": 45,
+   "credit": "Mohammad Usaid Abbasi, CC BY 3.0",
+   "cx": 0.55
+  },
+  {
+   "head": "The truth",
+   "say": "Scans found nothing here. The horse was finally found inside a different viaduct, further along the same line.",
+   "cap": "Scans found nothing here. The horse was finally found inside a different viaduct, further along the same line.",
+   "kind": "clip",
+   "clip": "Aerial_views_of_the_Jacobite_Steam_Train_crossing_the_Glenfinnan_Viaduct__Glenfinnan__Lochaber_Highland__United_Kingdom.mp4",
+   "start": 100,
+   "credit": "Mohammad Usaid Abbasi, CC BY 3.0",
+   "cx": 0.6
+  },
+  {
+   "img": "glenfinnan_jacobite.jpg",
+   "credit": "Eric Kilby, CC BY-SA 4.0",
+   "head": "A movie star",
+   "kind": "photo",
+   "kb": [
+    [
+     0.42,
+     0.5,
+     1.12
+    ],
+    [
+     0.58,
+     0.5,
+     1.12
+    ]
+   ],
+   "say": "Today the Jacobite steam train crosses it in summer, and the viaduct has appeared in four Harry Potter films.",
+   "cap": "Today the Jacobite steam train crosses it in summer, and the viaduct has appeared in four Harry Potter films."
+  },
+  {
+   "head": "Would you ride it?",
+   "say": "Would you ride it? Follow for a new train story every day.",
+   "cap": "Would you ride it? Follow for a new train story every day.",
+   "kind": "clip",
+   "clip": "Aerial_views_of_the_Jacobite_Steam_Train_crossing_the_Glenfinnan_Viaduct__Glenfinnan__Lochaber_Highland__United_Kingdom.mp4",
+   "start": 60,
+   "credit": "Mohammad Usaid Abbasi, CC BY 3.0",
+   "cx": 0.25
+  }
+ ]
+}

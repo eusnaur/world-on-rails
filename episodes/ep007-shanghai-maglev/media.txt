@@ -1,0 +1,8 @@
+# Real footage and photos fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+# photo | Commons file name | local name
+clip|Transrapid Shanghai maglev train ride.webm|0|360
+clip|Walktrough Transrapid Shanghai.webm|150|40
+photo|Shanghai Maglev 2.jpg|maglev_2.jpg
+photo|The Shanghai Transrapid maglev train.jpg|maglev_transrapid.jpg
+photo|Shanghai Maglev 1.jpg|maglev_1.jpg

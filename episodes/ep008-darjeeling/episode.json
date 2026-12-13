@@ -1,0 +1,128 @@
+{
+ "tag": "MOUNTAIN RAILWAYS #1",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "A train on the road?",
+   "say": "This little train shares the road with cars and motorbikes, all the way up into the Himalayas.",
+   "cap": "This little train shares the road with cars and motorbikes, all the way up into the Himalayas.",
+   "kind": "clip",
+   "clip": "Darjeeling_toy_train.mp4",
+   "start": 4,
+   "credit": "Gannu03, CC BY-SA 4.0",
+   "cx": 0.55
+  },
+  {
+   "img": "dhr_steam.jpg",
+   "credit": "Sirsendu Gayen, CC BY-SA 4.0",
+   "head": "The toy train",
+   "kind": "photo",
+   "kb": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.48,
+     1.18
+    ]
+   ],
+   "say": "It is the Darjeeling Himalayan Railway in India. Its track is just two feet wide, and it opened in eighteen eighty one.",
+   "cap": "It is the Darjeeling Himalayan Railway in India. Its track is just 2 feet wide, and it opened in 1881."
+  },
+  {
+   "img": "dhr_toytrain.jpg",
+   "credit": "Paramanu Sarkar, CC BY-SA 4.0",
+   "head": "Climbing 2,000 metres",
+   "kind": "photo",
+   "kb": [
+    [
+     0.4,
+     0.5,
+     1.15
+    ],
+    [
+     0.6,
+     0.5,
+     1.15
+    ]
+   ],
+   "say": "It climbs from about one hundred metres above the sea to more than two thousand, in less than ninety kilometres.",
+   "cap": "It climbs from about 100 metres above the sea to more than 2,000, in less than 90 kilometres."
+  },
+  {
+   "img": "dhr_road.jpg",
+   "credit": "Julian Nyča, CC BY-SA 3.0",
+   "head": "Loops and zig zags",
+   "kind": "photo",
+   "kb": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.48,
+     1.18
+    ]
+   ],
+   "say": "To gain height, it uses loops, and zig zags where the train reverses back and forth up the hillside.",
+   "cap": "To gain height, it uses loops, and zig zags where the train reverses back and forth up the hillside."
+  },
+  {
+   "img": "dhr_locos.jpg",
+   "credit": "Syed Sajidul Islam, CC BY-SA 4.0",
+   "head": "Steam since 1889",
+   "kind": "photo",
+   "kb": [
+    [
+     0.35,
+     0.5,
+     1.15
+    ],
+    [
+     0.6,
+     0.5,
+     1.15
+    ]
+   ],
+   "say": "Its little B class steam engines were built between eighteen eighty nine and nineteen twenty five, and some of them still run today.",
+   "cap": "Its little B class steam engines were built between 1889 and 1925, and some of them still run today."
+  },
+  {
+   "img": "dhr_station.jpg",
+   "credit": "Bernard Gagnon, CC BY-SA 4.0",
+   "head": "Ghum: 2,258 metres",
+   "kind": "photo",
+   "kb": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.48,
+     1.18
+    ]
+   ],
+   "say": "Near the top it passes Ghum, two thousand two hundred and fifty eight metres up, the highest station on the line.",
+   "cap": "Near the top it passes Ghum, 2,258 metres up, the highest station on the line."
+  },
+  {
+   "head": "World Heritage",
+   "say": "In nineteen ninety nine it became a UNESCO World Heritage Site. Would you ride it? Follow for a new train story every day.",
+   "cap": "In 1999 it became a UNESCO World Heritage Site. Would you ride it? Follow for a new train story every day.",
+   "kind": "clip",
+   "clip": "Darjeeling_toy_train.mp4",
+   "start": 14,
+   "credit": "Gannu03, CC BY-SA 4.0",
+   "cx": 0.42
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "tag": "RECORD BREAKERS #2",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "431 km/h",
+   "say": "This passenger train is doing four hundred and thirty one kilometres an hour. And it is not even touching the track.",
+   "cap": "This passenger train is doing 431 kilometres an hour. And it is not even touching the track.",
+   "kind": "clip",
+   "clip": "Transrapid_Shanghai_maglev_train_ride.mp4",
+   "start": 284,
+   "credit": "2rue, BarsMonster and Ron Meerbeek, CC BY 3.0",
+   "cx": 0.55
+  },
+  {
+   "img": "maglev_2.jpg",
+   "credit": "kallerna, CC BY-SA 4.0",
+   "head": "Shanghai Maglev",
+   "kind": "photo",
+   "kb": [
+    [
+     0.38,
+     0.5,
+     1.2
+    ],
+    [
+     0.6,
+     0.5,
+     1.2
+    ]
+   ],
+   "say": "This is the Shanghai maglev. It has no wheels on the rail. Magnets lift it and pull it along.",
+   "cap": "This is the Shanghai maglev. It has no wheels on the rail. Magnets lift it and pull it along."
+  },
+  {
+   "head": "Airport in 8 minutes",
+   "say": "For years it covered the thirty kilometres from the city to Pudong airport in just over eight minutes.",
+   "cap": "For years it covered the 30 kilometres from the city to Pudong airport in just over 8 minutes.",
+   "kind": "clip",
+   "clip": "Transrapid_Shanghai_maglev_train_ride.mp4",
+   "start": 345,
+   "credit": "2rue, BarsMonster and Ron Meerbeek, CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "img": "maglev_transrapid.jpg",
+   "credit": "Lars Plougmann, CC BY-SA 2.0",
+   "head": "Made in Germany",
+   "kind": "photo",
+   "kb": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.48,
+     1.18
+    ]
+   ],
+   "say": "It uses German Transrapid technology from Siemens and ThyssenKrupp, and it cost around ten billion yuan to build.",
+   "cap": "It uses German Transrapid technology from Siemens and ThyssenKrupp, and it cost around 10 billion yuan to build."
+  },
+  {
+   "head": "Record: 501 km/h",
+   "say": "In a test run in two thousand three, it reached five hundred and one kilometres an hour.",
+   "cap": "In a test run in 2003, it reached 501 kilometres an hour.",
+   "kind": "clip",
+   "clip": "Walktrough_Transrapid_Shanghai.mp4",
+   "start": 2,
+   "credit": "Ron Meerbeek, CC BY 3.0",
+   "cx": 0.35
+  },
+  {
+   "img": "maglev_1.jpg",
+   "credit": "kallerna, CC BY-SA 4.0",
+   "head": "A little slower now",
+   "kind": "photo",
+   "kb": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.48,
+     1.18
+    ]
+   ],
+   "say": "Since twenty twenty one it has run at a gentler three hundred kilometres an hour. Still faster than almost any train on Earth.",
+   "cap": "Since 2021 it has run at a gentler 300 kilometres an hour. Still faster than almost any train on Earth."
+  },
+  {
+   "head": "Would you ride it?",
+   "say": "Would you ride it? Follow for a new train story every day.",
+   "cap": "Would you ride it? Follow for a new train story every day.",
+   "kind": "clip",
+   "clip": "Transrapid_Shanghai_maglev_train_ride.mp4",
+   "start": 15,
+   "credit": "2rue, BarsMonster and Ron Meerbeek, CC BY 3.0",
+   "cx": 0.32
+  }
+ ]
+}

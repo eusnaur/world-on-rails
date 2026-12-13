@@ -1,0 +1,6 @@
+# Real footage and photos fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+# photo | Commons file name | local name
+clip|Aerial views of the Jacobite Steam Train crossing the Glenfinnan Viaduct, Glenfinnan, Lochaber Highland, United Kingdom.webm|0|140
+photo|Arches of Glenfinnan Viaduct - geograph.org.uk - 7242841.jpg|glenfinnan_arches.jpg
+photo|Glenfinnan Viaduct - Jacobite Express.jpg|glenfinnan_jacobite.jpg

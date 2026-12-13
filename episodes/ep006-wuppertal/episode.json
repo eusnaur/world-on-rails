@@ -1,0 +1,98 @@
+{
+ "tag": "STRANGE RAILWAYS #1",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "Upside down?",
+   "say": "This train hangs upside down above a city street. And it has done it for more than a hundred and twenty years.",
+   "cap": "This train hangs upside down above a city street. And it has done it for more than 120 years.",
+   "kind": "clip",
+   "clip": "Wuppertal___Kaiserstra_e_Schwebebahn_03__1__ies.mp4",
+   "start": 60,
+   "credit": "Frank Vincentz, CC BY-SA 3.0",
+   "cx": 0.55
+  },
+  {
+   "head": "Wuppertal Schwebebahn",
+   "say": "This is the Schwebebahn in Wuppertal, Germany. The first section opened in nineteen oh one.",
+   "cap": "This is the Schwebebahn in Wuppertal, Germany. The first section opened in 1901.",
+   "kind": "clip",
+   "clip": "Wuppertal___Vohwinkeler_Stra_e_Schwebebahn_01__1__ies.mp4",
+   "start": 0,
+   "credit": "Frank Vincentz, CC BY-SA 3.0",
+   "cx": 0.45
+  },
+  {
+   "img": "wuppertal_river.jpg",
+   "credit": "Acediscovery, CC BY 4.0",
+   "head": "Above the river",
+   "kind": "photo",
+   "kb": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.6,
+     1.2
+    ]
+   ],
+   "say": "For ten kilometres, the cars hang about twelve metres above the river Wupper.",
+   "cap": "For 10 kilometres, the cars hang about 12 metres above the river Wupper."
+  },
+  {
+   "head": "Over the traffic",
+   "say": "Then the line swings over the streets, with cars and buses passing right underneath.",
+   "cap": "Then the line swings over the streets, with cars and buses passing right underneath.",
+   "kind": "clip",
+   "clip": "Wuppertal___Kaiserstra_e_Schwebebahn_03__1__ies.mp4",
+   "start": 0,
+   "credit": "Frank Vincentz, CC BY-SA 3.0",
+   "cx": 0.5
+  },
+  {
+   "img": "wuppertal_gen15.jpg",
+   "credit": "guillanst, CC BY-SA 4.0",
+   "head": "The flying elephant",
+   "kind": "photo",
+   "kb": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.48,
+     1.18
+    ]
+   ],
+   "say": "In nineteen fifty, a circus elephant was taken on board for a publicity stunt. It panicked, jumped out, and landed in the river. It survived, and became famous as Tuffi.",
+   "cap": "In 1950, a circus elephant was taken on board for a publicity stunt. It panicked, jumped out, and landed in the river. It survived, and became famous as Tuffi."
+  },
+  {
+   "head": "Still running",
+   "say": "Today it carries around eighty thousand people every weekday, through twenty stations, in about thirty minutes end to end.",
+   "cap": "Today it carries around 80,000 people every weekday, through 20 stations, in about 30 minutes end to end.",
+   "kind": "clip",
+   "clip": "Wuppertal___Vohwinkeler_Stra_e_Schwebebahn_01__1__ies.mp4",
+   "start": 48,
+   "credit": "Frank Vincentz, CC BY-SA 3.0",
+   "cx": 0.38
+  },
+  {
+   "head": "Would you ride it?",
+   "say": "Would you ride it? Follow for a new train story every day.",
+   "cap": "Would you ride it? Follow for a new train story every day.",
+   "kind": "clip",
+   "clip": "Wuppertal___Kaiserstra_e_Schwebebahn_03__1__ies.mp4",
+   "start": 3,
+   "credit": "Frank Vincentz, CC BY-SA 3.0",
+   "cx": 0.5
+  }
+ ]
+}
